@@ -51,3 +51,6 @@ On 9 December 2026, Codex checked the Phase 3 requirements, corrected Phase 2 in
 
 
 Codex also prepared src/train_transformer.py, installed the separate Phase 3 environment, downloaded the pinned public pretrained checkpoint, and ran a two-training-question forward/backward smoke check without updating model weights. It recorded exact dependencies, file fingerprints and run instructions. Full fine-tuning, final test scoring, hosting, Phase 3 report completion and student explanation of this code are not asserted.
+
+
+On 9 December 2026, Codex ran the predefined two-learning-rate/six-epoch BERT-Mini fine-tuning search, selected the checkpoint using validation metrics only, verified saved predictions and actual encoder-weight changes, and documented the run. No Phase 3 test scoring, independent label audit, hosted weight upload or student review of this new code is asserted. Full training was not repeated solely to claim reproducibility; checkpoint reload verification is recorded with its narrower scope.

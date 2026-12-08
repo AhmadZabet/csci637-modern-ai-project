@@ -1,0 +1,23 @@
+{
+  "stage": "training_verified_validation_only",
+  "checks": {
+    "all_declared_epochs_completed": true,
+    "best_checkpoint_matches_selection_rule": true,
+    "saved_tokenizer_model_reproduce_validation_predictions": true,
+    "metrics_recomputed": true,
+    "training_class_weights_match_baseline_formula": true,
+    "encoder_parameters_changed": true,
+    "pretrained_checkpoint_unchanged": true,
+    "original_phase2_models_unchanged": true
+  },
+  "encoder_probe_max_abs_change": 0.005422599613666534,
+  "test_data_loaded": false,
+  "checkpoint_file_sha256": {
+    "config.json": "ca7aaac4cace1684b88a805521356dcea97ca2a894899e3c86a7d7dfd2e28b43",
+    "model.safetensors": "98583bd2dda2644881717e200e8c4b3b86602cf7d2e215020c2e552821424cd8",
+    "tokenizer.json": "2fc687b11de0bc1b3d8348f92e3b49ef1089a621506c7661fbf3248fcd54947e",
+    "tokenizer_config.json": "d5f198fc6bb21d1aebcc77d587eb6a5cf03f836e75ecea827fbfb5298491e63c",
+    "training_manifest.json": "9439d17c41ecb117b60013a0dcd7e68295670e496355899d0d9352528517bd35"
+  },
+  "scope": "Selected-checkpoint reload and validation checks, not a full repeated transformer training run."
+}

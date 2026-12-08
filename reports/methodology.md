@@ -217,3 +217,34 @@ Remaining work: compatible environment and model download, fine-tuning, three-mo
 ### Phase 3 setup verification
 
 The separate Python 3.12 environment and exact dependencies are recorded in requirements-phase3-lock.txt. The pinned pretrained BERT-Mini checkpoint loaded successfully. A two-training-question forward/backward check produced finite nonzero encoder gradients while leaving encoder parameters unchanged; no optimizer update or test access occurred. The new four-label head is randomly initialized. Actual package versions, parameter counts and pretrained-file hashes are recorded in reports/phase3_setup_check.json and the experiment setup. The training script is prepared but full fine-tuning has not started.
+
+
+## Phase 3 fine-tuning and validation selection (9 December 2026)
+
+BERT-Mini full fine-tuning completed on the fixed 1,014 training questions. Both declared learning rates ran for six epochs each. The selected checkpoint uses learning rate 5e-05 and epoch 6, with validation accuracy 85.51% and macro-F1 0.8162 on 207 questions. Selection used macro-F1, then accuracy, then the declared iteration order. The saved tokenizer/model reproduce every recorded validation prediction. An encoder parameter probe differs from its pretrained value, confirming encoder fine-tuning. The pinned pretrained checkpoint and original Phase 2 models remain unchanged. No test data was loaded or scored in this step. These validation scores were used for selection and are not final test performance.
+
+| Learning rate | Epoch | Weighted training loss | Validation accuracy | Validation macro-F1 |
+|---|---:|---:|---:|---:|
+| 2e-05 | 1 | 1.3852 | 55.07% | 0.3771 |
+| 2e-05 | 2 | 1.3005 | 69.57% | 0.6350 |
+| 2e-05 | 3 | 1.1670 | 74.40% | 0.6972 |
+| 2e-05 | 4 | 1.0357 | 75.36% | 0.6939 |
+| 2e-05 | 5 | 0.9373 | 79.23% | 0.7452 |
+| 2e-05 | 6 | 0.8949 | 80.19% | 0.7559 |
+| 5e-05 | 1 | 1.3611 | 69.08% | 0.6051 |
+| 5e-05 | 2 | 1.0568 | 79.71% | 0.7461 |
+| 5e-05 | 3 | 0.7205 | 82.13% | 0.7771 |
+| 5e-05 | 4 | 0.5460 | 83.09% | 0.7904 |
+| 5e-05 | 5 | 0.4514 | 85.02% | 0.8090 |
+| 5e-05 | 6 | 0.4038 | 85.51% | 0.8162 |
+
+Selected-checkpoint validation results by subject:
+
+| Subject | Precision | Recall | F1 | Support |
+|---|---:|---:|---:|---:|
+| Biology | 0.914 | 0.960 | 0.937 | 100 |
+| Chemistry | 0.757 | 0.757 | 0.757 | 37 |
+| Physics | 0.771 | 0.771 | 0.771 | 35 |
+| Earth and Space Science | 0.867 | 0.743 | 0.800 | 35 |
+
+These results use the same mixed human/AI labels and frozen data as the revised baselines. Pretrained representations differ from TF-IDF, and input questions are truncated to 128 tokens when needed. A single seed and the small curated validation/test datasets limit conclusions. Reload verification is not a full repeated transformer-training reproduction. Final three-model test comparison, error analysis, model-weight hosting and the Phase 3 PDF are pending.

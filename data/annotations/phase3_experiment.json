@@ -1,7 +1,7 @@
 {
   "phase": "Phase 3 transformer fine-tuning",
   "created_date": "2026-12-09",
-  "status": "environment_and_pinned_checkpoint_checked_no_fine_tuning",
+  "status": "fine_tuning_completed_validation_selected_test_not_scored",
   "task": "Four-class science question subject classification",
   "classes": [
     "Biology",
@@ -88,5 +88,16 @@
     "weights_link": "Pending trained artifact and hosting choice; do not commit weight binaries.",
     "release_tag": "phase-3 after completed review/submission; keep previous tags unchanged."
   },
-  "pending_student_review": "Phase 2 personal code-explanation record remains pending; starting Phase 3 does not mark it complete."
+  "pending_student_review": "Phase 2 personal code-explanation record remains pending; starting Phase 3 does not mark it complete.",
+  "selected_checkpoint": {
+    "path": "models/phase3_transformer/best",
+    "learning_rate": 5e-05,
+    "epoch": 6,
+    "validation_accuracy": 0.855072463768116,
+    "validation_macro_f1": 0.8161926735097467,
+    "selection_report": "reports/phase3_validation.json",
+    "verification_report": "reports/phase3_training_verification.json",
+    "model_sha256": "98583bd2dda2644881717e200e8c4b3b86602cf7d2e215020c2e552821424cd8"
+  },
+  "selection_frozen": "Checkpoint selected before Phase 3 test scoring. Do not tune using future test results."
 }

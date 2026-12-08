@@ -62,7 +62,7 @@ SciQ by Johannes Welbl, Nelson F. Liu and Matt Gardner, *Crowdsourcing Multiple 
 
 ## Phase 3 progress
 
-The checked experiment setup is in data/annotations/phase3_experiment.json. Phase 3 uses a separate Python 3.12 environment (.venv-phase3), the pinned BERT-Mini checkpoint, and exactly the corrected Phase 2 splits. Environment and pinned-checkpoint setup checks passed. No transformer has been fine-tuned or test-scored, and no hosted fine-tuned weights exist yet.
+The checked experiment setup is in data/annotations/phase3_experiment.json. Phase 3 uses a separate Python 3.12 environment (.venv-phase3), the pinned BERT-Mini checkpoint, and exactly the corrected Phase 2 splits. Environment and pinned-checkpoint setup checks passed. BERT-Mini is now fine-tuned and validation-selected. Phase 3 test comparison and hosted weight delivery remain unfinished.
 
 ### Phase 3 environment and commands
 
@@ -75,4 +75,10 @@ Phase 3 uses Python 3.12 in .venv-phase3, separate from the original Python 3.15
 
 The default command checks the frozen revised Phase 2 input hash, loads the pinned pretrained checkpoint, and exercises encoder gradients on two training questions without an optimizer step. It records reports/phase3_setup_check.json. It does not load test questions, fine-tune the model or report accuracy. The new four-class head is initially random; initialization messages are expected.
 
-The next training step is `.\.venv-phase3\Scripts\python.exe src\train_transformer.py --train`. Its declared two-learning-rate/six-epoch search selects checkpoints on validation macro-F1, saves the best model under models/phase3_transformer/best and records reports/phase3_validation.json. Weights remain ignored by Git. Test comparison, error analysis, linked trained weights and the Phase 3 report remain separate unfinished steps.
+The completed fine-tuning command is `.\.venv-phase3\Scripts\python.exe src\train_transformer.py --train`. It refuses to overwrite an existing run. Its declared two-learning-rate/six-epoch search selects checkpoints on validation macro-F1, saves the best model under models/phase3_transformer/best and records reports/phase3_validation.json. Weights remain ignored by Git. Test comparison, error analysis, linked trained weights and the Phase 3 report remain separate unfinished steps.
+
+### Phase 3 fine-tuning completed (9 December 2026)
+
+BERT-Mini full fine-tuning completed on the fixed 1,014 training questions. Both declared learning rates ran for six epochs each. The selected checkpoint uses learning rate 5e-05 and epoch 6, with validation accuracy 85.51% and macro-F1 0.8162 on 207 questions. Selection used macro-F1, then accuracy, then the declared iteration order. The saved tokenizer/model reproduce every recorded validation prediction. An encoder parameter probe differs from its pretrained value, confirming encoder fine-tuning. The pinned pretrained checkpoint and original Phase 2 models remain unchanged. No test data was loaded or scored in this step. These validation scores were used for selection and are not final test performance.
+
+The selected model/tokenizer are local under models/phase3_transformer/best and remain ignored by Git. Training history and selection are in reports/phase3_validation.json; checkpoint hashes and verification scope are in reports/phase3_training_verification.json. Next: evaluate the frozen checkpoint on the same 100 test questions alongside the revised LR/MLP baselines, then categorize errors, prepare the Phase 3 report and arrange a trained-weight link.

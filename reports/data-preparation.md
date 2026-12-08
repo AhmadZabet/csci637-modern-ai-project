@@ -84,3 +84,10 @@ Separate-folder and public-output-directory reproduction checks passed, includin
 ## Phase 3 setup verification (9 December 2026)
 
 Phase 3 reuses exactly the revised frozen 1,014 training / 207 validation inputs. Their canonical JSON fingerprint matches both corrected Phase 2 reports. The 100 test IDs remain fixed and were not loaded by the setup check. Separate Python 3.12 dependencies avoid changing the Phase 2 Python 3.15 environment. BERT-Mini is pinned to revision 5e123abc2480f0c4b4cac186d3b3f09299c258fc. Pretrained config, vocabulary and checkpoint hashes are recorded. The model/tokenizer and encoder-gradient check passed without an optimizer update. This is an environment/model-loading check, not a completed fine-tuning experiment or reproduction of future Phase 3 results.
+
+
+## Phase 3 training verification (9 December 2026)
+
+BERT-Mini full fine-tuning completed on the fixed 1,014 training questions. Both declared learning rates ran for six epochs each. The selected checkpoint uses learning rate 5e-05 and epoch 6, with validation accuracy 85.51% and macro-F1 0.8162 on 207 questions. Selection used macro-F1, then accuracy, then the declared iteration order. The saved tokenizer/model reproduce every recorded validation prediction. An encoder parameter probe differs from its pretrained value, confirming encoder fine-tuning. The pinned pretrained checkpoint and original Phase 2 models remain unchanged. No test data was loaded or scored in this step. These validation scores were used for selection and are not final test performance.
+
+Checks covered all 12 declared epoch/learning-rate combinations, finite weighted training losses, selection-rule agreement, saved-model/tokenizer reload, recomputed validation metrics, class-weight formula, encoder changes, and unchanged original model/checkpoint hashes. No full repeat training run or Phase 3 test evaluation occurred. Checkpoint-file SHA-256 values are recorded for the next evaluation step.
