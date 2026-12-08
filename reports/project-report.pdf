@@ -3,21 +3,22 @@
 1 0 obj
 <<
 /Producer (pypdf)
-/Title (CSCI637 Science Study Assistant \055 Phase 1 and Revised Phase 2)
+/Title (CSCI637 Science Study Assistant \055 Phases 1\0553)
 /Author (Ahmad Zabet)
 >>
 endobj
 2 0 obj
 <<
 /Type /Pages
-/Count 6
-/Kids [ 4 0 R 10 0 R 12 0 R 17 0 R 22 0 R 25 0 R ]
+/Count 10
+/Kids [ 4 0 R 10 0 R 12 0 R 17 0 R 22 0 R 25 0 R 29 0 R 35 0 R 38 0 R 41 0 R ]
 >>
 endobj
 3 0 obj
 <<
 /Type /Catalog
 /Pages 2 0 R
+/Outlines 48 0 R
 >>
 endobj
 4 0 obj
@@ -1355,43 +1356,1601 @@ endobj
 /Type /Font
 >>
 endobj
+29 0 obj
+<<
+/Contents 30 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 31 0 R
+/F1-0 32 0 R
+/F2 33 0 R
+/F3 34 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 7227
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.321569 .392157 .470588 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 813 Tm (CSCI637 | SCIENCE STUDY ASSISTANT | PHASE 3) Tj T* ET
+BT 1 0 0 1 48 29 Tm (Ahmad Zabet | 9 December 2026) Tj T* ET
+BT 1 0 0 1 542.552 29 Tm (1) Tj T* ET
+Q
+q
+1 0 0 1 54 755.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 18 Tf 22 TL 97.1088 0 Td (Phase 3: Transformer Fine-Tuning) Tj T* -97.1088 0 Td ET
+Q
+Q
+q
+1 0 0 1 54 736.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3.2 Tm /F1 10 Tf 13.2 TL (Ahmad Zabet | CSCI637 | Dr. Maysaa Khalil | 9 December 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 676.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 10 Tf 13.2 TL (BERT-Mini was fine-tuned to classify science questions into four subjects and compared with the revised) Tj T* (Phase 2 logistic-regression \(LR\) and multilayer-perceptron \(MLP\) baselines. This is the classification) Tj T* (component of the planned study assistant; it does not yet generate answers, retrieve evidence or measure) Tj T* (learning outcomes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 652.8898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (1 Data and pretrained model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 524.0898 cm
+q
+.898039 .941176 .952941 rg
+n 0 121.8 499 -20.3 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 105.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Subject) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 105.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Training) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 105.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Validation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 105.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Fixed test) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Biology) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (544) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (100) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (44) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Chemistry) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (186) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (37) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Physics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (153) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (19) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Earth and Space Science) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (131) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (35) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (18) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Total) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (1014) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (207) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (100) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.792157 .835294 .854902 RG
+.3 w
+n 0 101.5 m 499 101.5 l S
+n 0 81.2 m 499 81.2 l S
+n 0 60.9 m 499 60.9 l S
+n 0 40.6 m 499 40.6 l S
+n 0 20.3 m 499 20.3 l S
+n 0 0 m 499 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 517.0898 cm
+Q
+q
+1 0 0 1 54 451.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 10 Tf 13.2 TL (All three models use the same frozen expanded training/validation records and the same 100 test IDs and) Tj T* (labels. Inputs are question text only; answers, choices, passages and review metadata are excluded. Training) Tj T* (labels include 653 recorded student confirmations and 361 AI reviews; validation includes 39 and 168) Tj T* (respectively. The curated test was previously observed in Phase 2, so this is a follow-up comparison, not a) Tj T* (pristine first test.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 398.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37 Tm /F1 9 Tf 11.5 TL (The pinned prajjwal1/bert-mini checkpoint has four encoder layers, hidden size 256 and 11,171,588 parameters including) Tj T* -0.117972 Tw (the new four-class head. Full fine-tuning updates the encoder and head; no LoRA is used. Its compact size suits the Intel i5) Tj T* 0 Tw (CPU / 15.7 GB RAM machine. Revision: 5e123abc2480f0c4b4cac186d3b3f09299c258fc. Model-card metadata records) Tj T* (MIT licensing; SciQ is CC BY-NC 3.0. [1-2]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 374.0898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (2 Declared training and selection) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 231.6898 cm
+q
+.898039 .941176 .952941 rg
+n 0 135.4 499 -20.3 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 119.1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Setting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126 119.1 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 98.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Search / selection) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126 87.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 9 Tf 11.3 TL (Learning rates 2e-5 and 5e-5; six epochs each; select validation macro-F1, then accuracy;) Tj T* (exact ties use lower rate then earlier epoch.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 67.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Optimization) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126 67.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (AdamW; weight decay 0.01; linear decay; 10% warmup; gradient norm cap 1.0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 46.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Inputs / repeatability) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126 35.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 9 Tf 11.3 TL (Batch 16; maximum 128 tokens; seed 637; CPU, four threads; fresh pretrained initialization) Tj T* (per rate.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 15.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Class balancing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 126 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 9 Tf 11.3 TL (Training-only weights n_train / \(4 x class_count\), matching the revised baselines; weighted) Tj T* (per-example cross-entropy averaged over each batch.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.792157 .835294 .854902 RG
+.3 w
+n 0 115.1 m 499 115.1 l S
+n 0 83.5 m 499 83.5 l S
+n 0 63.2 m 499 63.2 l S
+n 0 31.6 m 499 31.6 l S
+n 0 0 m 499 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 224.6898 cm
+Q
+q
+1 0 0 1 54 190.1898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 25.5 Tm /F1 9 Tf 11.5 TL (Twelve epoch checkpoints were compared using validation only. The selected learning rate is 5e-5 at epoch 6: 177/207) Tj T* (correct, accuracy 85.51%, macro-F1 0.8162. Training never loaded the test split. Validation scores served model selection) Tj T* (and are distinct from the final test results. All 12 epoch metrics are retained in phase3_validation.json.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500 20 50 20 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.392157 0.470588 rg
+BT
+1 0 0 1 542.552 29 Tm
+(7) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+31 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+32 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+33 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+34 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+35 0 obj
+<<
+/Contents 36 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 31 0 R
+/F1-0 37 0 R
+/F2 33 0 R
+/F3 34 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+36 0 obj
+<<
+/Length 9325
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.321569 .392157 .470588 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 813 Tm (CSCI637 | SCIENCE STUDY ASSISTANT | PHASE 3) Tj T* ET
+BT 1 0 0 1 48 29 Tm (Ahmad Zabet | 9 December 2026) Tj T* ET
+BT 1 0 0 1 542.552 29 Tm (2) Tj T* ET
+Q
+q
+1 0 0 1 54 761.8898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (3 Fixed-test comparison) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 653.3898 cm
+q
+.898039 .941176 .952941 rg
+n 0 101.5 499 -20.3 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Model) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Correct / 100) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Accuracy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Macro-F1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (TF-IDF + LR) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (77) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (77.00%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.7148) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (TF-IDF + MLP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (78) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (78.00%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.7293) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Fine-tuned BERT-Mini) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (80) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (80.00%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.7551) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Majority reference) Tj T* ET
+Q
+Q
+q
+1 0 0 1 230 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (44) Tj T* ET
+Q
+Q
+q
+1 0 0 1 320 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (44.00%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 415 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.1528) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.792157 .835294 .854902 RG
+.3 w
+n 0 81.2 m 499 81.2 l S
+n 0 60.9 m 499 60.9 l S
+n 0 40.6 m 499 40.6 l S
+n 0 20.3 m 499 20.3 l S
+n 0 0 m 499 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 646.3898 cm
+Q
+q
+1 0 0 1 54 593.5898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 10 Tf 13.2 TL (BERT-Mini scores highest on this set, by three questions over LR and two over MLP. This small, single-seed) Tj T* (comparison does not establish robust statistical superiority. Its 80% accuracy and 0.7551 macro-F1 remain) Tj T* (below the stated targets of 85% and 0.80. No model was retuned after test scoring. Pretrained BERT) Tj T* (representations differ from training-fitted TF-IDF; the comparison does not isolate architecture alone.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 569.5898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (4 Per-subject test precision, recall and F1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 461.0898 cm
+q
+.898039 .941176 .952941 rg
+n 0 101.5 499 -20.3 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Subject \(support\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (LR: P / R / F1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (MLP: P / R / F1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (BERT: P / R / F1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Biology \(44\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.782 / 0.977 / 0.869) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.782 / 0.977 / 0.869) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.930 / 0.909 / 0.920) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Chemistry \(19\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.846 / 0.579 / 0.688) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.857 / 0.632 / 0.727) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.778 / 0.737 / 0.757) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Physics \(19\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.682 / 0.789 / 0.732) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.714 / 0.789 / 0.750) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.607 / 0.895 / 0.723) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Earth and Space Science \(18\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.800 / 0.444 / 0.571) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.800 / 0.444 / 0.571) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0.818 / 0.500 / 0.621) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.792157 .835294 .854902 RG
+.3 w
+n 0 81.2 m 499 81.2 l S
+n 0 60.9 m 499 60.9 l S
+n 0 40.6 m 499 40.6 l S
+n 0 20.3 m 499 20.3 l S
+n 0 0 m 499 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 454.0898 cm
+Q
+q
+1 0 0 1 54 430.0898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (5 Test confusion matrices) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 400.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 9 Tf 11.5 TL (Rows are true labels. Each cell below lists predicted counts in B / C / P / E order: Biology, Chemistry, Physics, Earth and) Tj T* (Space Science. Each model matrix sums to 100.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 291.5898 cm
+q
+.898039 .941176 .952941 rg
+n 0 101.5 499 -20.3 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (True subject) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (LR: B / C / P / E) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (MLP: B / C / P / E) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 85.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (BERT: B / C / P / E) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Biology) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (43 / 0 / 0 / 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (43 / 0 / 0 / 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 64.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (40 / 1 / 1 / 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Chemistry) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (5 / 11 / 3 / 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (4 / 12 / 3 / 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 44.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (1 / 14 / 4 / 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Physics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (1 / 2 / 15 / 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (1 / 2 / 15 / 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 24.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (0 / 2 / 17 / 0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Earth and Space Science) Tj T* ET
+Q
+Q
+q
+1 0 0 1 154 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (6 / 0 / 4 / 8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 271 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (7 / 0 / 3 / 8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 388 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (2 / 1 / 6 / 9) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.792157 .835294 .854902 RG
+.3 w
+n 0 81.2 m 499 81.2 l S
+n 0 60.9 m 499 60.9 l S
+n 0 40.6 m 499 40.6 l S
+n 0 20.3 m 499 20.3 l S
+n 0 0 m 499 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 284.5898 cm
+Q
+q
+1 0 0 1 54 244.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.6 Tm /F1 10 Tf 13.2 TL (Earth and Space Science remains the weakest BERT-Mini class by recall: 9/18 correct, with six classified as) Tj T* (Physics. Biology has 40/44 correct, Chemistry 14/19 and Physics 17/19. These figures describe subject) Tj T* (routing, not answer correctness or explanation quality.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 191.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37 Tm /F1 9 Tf 11.5 TL (Scoring verified saved checkpoint hashes, reproduced the selected validation predictions, matched the original test) Tj T* (fingerprint and recomputed baseline metrics from their archived predictions. The model files and Phase 2 results remained) Tj T* (unchanged. All predictions, source IDs, target checks and confusion matrices are recorded in) Tj T* (phase3_test_comparison.json.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500 20 50 20 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.392157 0.470588 rg
+BT
+1 0 0 1 542.552 29 Tm
+(8) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+37 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+38 0 obj
+<<
+/Contents 39 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 31 0 R
+/F1-0 40 0 R
+/F2 33 0 R
+/F3 34 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+39 0 obj
+<<
+/Length 5880
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.321569 .392157 .470588 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 813 Tm (CSCI637 | SCIENCE STUDY ASSISTANT | PHASE 3) Tj T* ET
+BT 1 0 0 1 48 29 Tm (Ahmad Zabet | 9 December 2026) Tj T* ET
+BT 1 0 0 1 542.552 29 Tm (3) Tj T* ET
+Q
+q
+1 0 0 1 54 761.8898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (6 Descriptive analysis of all 20 BERT-Mini errors) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 702.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 10 Tf 13.2 TL (Codex inspected each error with its fixed primary label and supporting source passage. The following) Tj T* (categories were defined after scoring. They are editorial interpretations of question content, not independently) Tj T* (validated causes. One primary category per error makes the counts additive; conceptual overlap remains) Tj T* (possible. No test labels were changed or alternative subjects rescored as correct.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 579.9898 cm
+q
+.898039 .941176 .952941 rg
+n 0 115.1 499 -20.3 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 98.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Primary category) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161 98.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Count) Tj T* ET
+Q
+Q
+q
+1 0 0 1 206 98.8 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Description) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 78.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Overlapping subject content) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161 78.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 206 67.2 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 9 Tf 11.3 TL (Explicit concepts from more than one subject, such as anatomy with) Tj T* (optics.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 46.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Limited subject context) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161 46.9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 206 35.6 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 9 Tf 11.3 TL (The question omits its passage's disciplinary frame or asks a) Tj T* (passage-dependent detail.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 15.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (Specialized topic routing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 161 15.3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F1 9 Tf 11.3 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 206 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.6 Tm /F1 9 Tf 11.3 TL -0.058182 Tw (The question contains a domain term but is predicted in another subject;) Tj T* 0 Tw (this does not prove a vocabulary deficit.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.792157 .835294 .854902 RG
+.3 w
+n 0 94.8 m 499 94.8 l S
+n 0 63.2 m 499 63.2 l S
+n 0 31.6 m 499 31.6 l S
+n 0 0 m 499 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 572.9898 cm
+Q
+q
+1 0 0 1 54 548.9898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Representative example A: anatomy and optics) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 475.9898 cm
+q
+BT 1 0 0 1 0 56 Tm 13.2 TL /F2 10 Tf 0 0 0 rg (ID:) Tj /F1 10 Tf ( sciq_test_00076) Tj  T* /F2 10 Tf (Question:) Tj /F1 10 Tf ( The lens and other parts of the eye work together to focus a real image on what eye structure?) Tj  T* /F2 10 Tf (Reference:) Tj /F1 10 Tf ( Biology. ) Tj /F2 10 Tf (BERT-Mini:) Tj /F1 10 Tf ( Physics. ) Tj /F2 10 Tf (LR and MLP:) Tj /F1 10 Tf ( Biology.) Tj  T* /F2 10 Tf (Interpretation:) Tj /F1 10 Tf ( The eye-anatomy reference overlaps with real-image optics. The supplied answer, retina,) Tj T* (supports the biological frame but was not an inference input.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 451.9898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Representative example B: missing disciplinary context) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 365.7898 cm
+q
+BT 1 0 0 1 0 69.2 Tm 13.2 TL /F2 10 Tf 0 0 0 rg (ID:) Tj /F1 10 Tf ( sciq_test_00036_adapted_v2) Tj  T* /F2 10 Tf (Question:) Tj /F1 10 Tf ( In which unit is heat energy measured?) Tj  T* /F2 10 Tf (Reference:) Tj /F1 10 Tf ( Chemistry. ) Tj /F2 10 Tf (All three predictions:) Tj /F1 10 Tf ( Physics.) Tj  T* /F2 10 Tf (Interpretation:) Tj /F1 10 Tf ( The supporting passage refers to chemical reactions, while the question itself asks a general) Tj T* (energy-unit fact. Ahmad previously retained Chemistry as the primary reference. That decision is preserved,) Tj T* (and the wrong prediction is still counted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 341.7898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Representative example C: specialized topic routing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 268.7898 cm
+q
+BT 1 0 0 1 0 56 Tm 13.2 TL /F2 10 Tf 0 0 0 rg (ID:) Tj /F1 10 Tf ( sciq_test_00234) Tj  T* /F2 10 Tf (Question:) Tj /F1 10 Tf ( A solenoid wrapped around a bar of iron or other ferromagnetic material forms what?) Tj  T* /F2 10 Tf (Reference:) Tj /F1 10 Tf ( Physics. ) Tj /F2 10 Tf (BERT-Mini:) Tj /F1 10 Tf ( Chemistry. ) Tj /F2 10 Tf (LR and MLP:) Tj /F1 10 Tf ( Earth and Space Science.) Tj  T* /F2 10 Tf (Interpretation:) Tj /F1 10 Tf ( Solenoid and ferromagnetism concern electromagnets. Mention of iron is a possible) Tj T* (competing cue; no attribution experiment established it as the reason for the error.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 204.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 48.5 Tm /F1 9 Tf 11.5 TL (All three models misclassify 13 of the same questions. BERT-Mini misclassifies seven questions both baselines classify) Tj T* (correctly and correctly classifies nine both baselines misclassify. No test question exceeded 128 tokens, so truncation) Tj T* (cannot explain these errors. Passages and answers informed only this editorial analysis; classifiers received questions) Tj T* (alone. All 20 item-level judgments, source IDs, baseline predictions and category definitions are in) Tj T* (phase3_error_analysis.json.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500 20 50 20 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.392157 0.470588 rg
+BT
+1 0 0 1 542.552 29 Tm
+(9) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+40 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+41 0 obj
+<<
+/Annots [ 42 0 R 43 0 R ]
+/Contents 44 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 31 0 R
+/F1-0 45 0 R
+/F2 33 0 R
+/F3 34 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+42 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057huggingface\056co\057prajjwal1\057bert\055mini)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 66.51 216.8898 223.56 227.6898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+43 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057huggingface\056co\057datasets\057allenai\057sciq)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 241.074 216.8898 343.62 227.6898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+44 0 obj
+<<
+/Length 5276
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.321569 .392157 .470588 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 813 Tm (CSCI637 | SCIENCE STUDY ASSISTANT | PHASE 3) Tj T* ET
+BT 1 0 0 1 48 29 Tm (Ahmad Zabet | 9 December 2026) Tj T* ET
+BT 1 0 0 1 542.552 29 Tm (4) Tj T* ET
+Q
+q
+1 0 0 1 54 761.8898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (7 Reproduction, verification and model artifact) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 715.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 29.6 Tm /F1 10 Tf 13.2 TL (Use the separate Python 3.12 environment; the original Phase 2 environment is preserved. Locked) Tj T* (dependencies record torch 2.15.0+cpu, transformers 5.27.0 and scikit-learn 1.9.1. The commands below run) Tj T* (from the project root after the Phase 1 data-preparation steps in README.md. [3]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 662.2898 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F3 8.5 Tf 11.5 TL (.\\.venv-phase3\\Scripts\\python.exe -m pip install -r requirements-phase3-lock.txt) Tj T* (.\\.venv-phase3\\Scripts\\python.exe src\\train_transformer.py) Tj T* (.\\.venv-phase3\\Scripts\\python.exe src\\train_transformer.py --train) Tj T* (.\\.venv-phase3\\Scripts\\python.exe src\\evaluate_baselines.py --transformer) Tj T* ET
+Q
+q
+1 0 0 1 54 619.7898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 25.5 Tm /F1 9 Tf 11.5 TL (The training script without --train checks setup; --train runs the declared search and refuses to overwrite an existing result.) Tj T* (Regeneration requires a fresh working copy/output state with the frozen annotations and prior baseline reports, not) Tj T* (rerunning training over the delivered checkpoint.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 578.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 25.5 Tm /F1 9 Tf 11.5 TL (Frozen train/validation inputs: data/annotations/phase2_revision_frozen_data.json. Experiment settings:) Tj T* (data/annotations/phase3_experiment.json. Saved model/tokenizer: models/phase3_transformer/best. Training manifest) Tj T* (and verification reports retain settings, dependency versions and SHA-256 fingerprints.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 518.4898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 42.8 Tm /F1 10 Tf 13.2 TL (Checkpoint reload reproduced every recorded validation prediction and metric. A changed encoder-weight) Tj T* (probe confirms encoder fine-tuning, while the pretrained checkpoint stayed intact. All declared epoch records) Tj T* (and finite losses were checked. This is checkpoint/reload verification, not a second full training run,) Tj T* (fresh-install test or cross-platform reproduction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 488.4898 cm
+q
+BT 1 0 0 1 0 14 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (Selected model.safetensors SHA-256:) Tj /F1 9 Tf  T* (98583bd2dda2644881717e200e8c4b3b86602cf7d2e215020c2e552821424cd8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 441.8898 cm
+q
+BT 1 0 0 1 0 29.6 Tm 13.2 TL /F2 10 Tf 0 0 0 rg (Delivery status:) Tj /F1 10 Tf ( Trained weight binaries remain local and excluded from Git. A hosted download link and) Tj T* (phase-3 submission/tag are still pending. This report does not claim their completion. Earlier phases remain in) Tj T* (the cumulative report; this standalone section is four pages.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 417.8898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (8 Limitations and AI disclosure) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 331.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 69.2 Tm /F1 10 Tf 13.2 TL (The train/validation labels mix human confirmations and AI source-context self-review. The same Codex) Tj T* (assistant proposed and judged AI labels, without independent expert validation or a blinded gold-standard) Tj T* (audit. This can affect selection and measured performance. The 100 curated test items were previously seen,) Tj T* (include 16 adaptations, and represent only four primary subject labels. Interdisciplinary boundaries are) Tj T* (imperfect. A single seed and two learning rates provide limited coverage; targets were not relaxed after) Tj T* (observing results.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 258.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 56 Tm /F1 10 Tf 13.2 TL (Codex helped clarify concepts, implement and debug preparation/training/evaluation code, draft and) Tj T* (self-review labels, run experiments, inspect errors and prepare documentation and PDFs. AI_USE.md records) Tj T* (the contribution and actual student approvals. Personal explanation/review of the newer code remains) Tj T* (pending; no student approval of the new error categories or grade change is asserted. Phase 4 retrieval and) Tj T* (answer generation have not been implemented here.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 234.6898 cm
+q
+.070588 .403922 .47451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (References and supporting records) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 193.1898 cm
+q
+BT 1 0 0 1 0 25.5 Tm 11.5 TL /F1 9 Tf 0 0 0 rg ([1] ) Tj (Pinned BERT-Mini model card and files) Tj (. [2] ) Tj (AllenAI SciQ dataset card) Tj (. [3] requirements-phase3-lock.txt and) Tj T* (README.md. Experiment records: phase3_validation.json; phase3_training_verification.json;) Tj T* (phase3_test_comparison.json; phase3_error_analysis.json \(all under reports/\).) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+500 20 50 20 re
+f*
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+0.321569 0.392157 0.470588 rg
+BT
+1 0 0 1 538.104 29 Tm
+(10) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+45 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+46 0 obj
+<<
+/D [ 4 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+47 0 obj
+<<
+/A 46 0 R
+/Title (Phase 1 \055 Data and evaluation)
+/Parent 48 0 R
+/Count 0
+/Next 50 0 R
+>>
+endobj
+48 0 obj
+<<
+/First 47 0 R
+/Count 3
+/Last 52 0 R
+>>
+endobj
+49 0 obj
+<<
+/D [ 17 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+50 0 obj
+<<
+/A 49 0 R
+/Title (Phase 2 \055 Revised baselines)
+/Prev 47 0 R
+/Parent 48 0 R
+/Count 0
+/Next 52 0 R
+>>
+endobj
+51 0 obj
+<<
+/D [ 29 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+52 0 obj
+<<
+/A 51 0 R
+/Title (Phase 3 \055 Transformer fine\055tuning)
+/Prev 50 0 R
+/Parent 48 0 R
+/Count 0
+>>
+endobj
 xref
-0 29
+0 53
 0000000000 65535 f 
 0000000015 00000 n 
-0000000150 00000 n 
-0000000244 00000 n 
-0000000293 00000 n 
-0000000492 00000 n 
-0000003046 00000 n 
-0000003097 00000 n 
-0000003204 00000 n 
-0000003316 00000 n 
-0000003431 00000 n 
-0000003632 00000 n 
-0000006355 00000 n 
-0000006589 00000 n 
-0000009592 00000 n 
-0000009806 00000 n 
-0000010016 00000 n 
-0000010240 00000 n 
-0000010488 00000 n 
-0000018450 00000 n 
-0000018558 00000 n 
-0000018666 00000 n 
-0000018779 00000 n 
-0000019027 00000 n 
-0000027724 00000 n 
-0000027832 00000 n 
-0000028087 00000 n 
-0000028366 00000 n 
-0000034334 00000 n 
+0000000136 00000 n 
+0000000259 00000 n 
+0000000325 00000 n 
+0000000524 00000 n 
+0000003078 00000 n 
+0000003129 00000 n 
+0000003236 00000 n 
+0000003348 00000 n 
+0000003463 00000 n 
+0000003664 00000 n 
+0000006387 00000 n 
+0000006621 00000 n 
+0000009624 00000 n 
+0000009838 00000 n 
+0000010048 00000 n 
+0000010272 00000 n 
+0000010520 00000 n 
+0000018482 00000 n 
+0000018590 00000 n 
+0000018698 00000 n 
+0000018811 00000 n 
+0000019059 00000 n 
+0000027756 00000 n 
+0000027864 00000 n 
+0000028119 00000 n 
+0000028398 00000 n 
+0000034366 00000 n 
+0000034474 00000 n 
+0000034733 00000 n 
+0000042013 00000 n 
+0000042121 00000 n 
+0000042229 00000 n 
+0000042342 00000 n 
+0000042448 00000 n 
+0000042707 00000 n 
+0000052085 00000 n 
+0000052193 00000 n 
+0000052452 00000 n 
+0000058385 00000 n 
+0000058493 00000 n 
+0000058766 00000 n 
+0000058977 00000 n 
+0000059192 00000 n 
+0000064521 00000 n 
+0000064629 00000 n 
+0000064678 00000 n 
+0000064789 00000 n 
+0000064847 00000 n 
+0000064897 00000 n 
+0000065019 00000 n 
+0000065069 00000 n 
 trailer
 <<
-/Size 29
+/Size 53
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-34442
+65187
 %%EOF

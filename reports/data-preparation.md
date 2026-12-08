@@ -1,6 +1,6 @@
 # Data preparation and verification
 
-**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. Phase 3 PDFs, linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
+**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. The four-page Phase 3 PDF and ten-page cumulative PDF are prepared and visually checked. Linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
 
 
 Ahmad Zabet | CSCI637 | Updated 17 November 2026
@@ -96,3 +96,8 @@ Checks covered all 12 declared epoch/learning-rate combinations, finite weighted
 ## Phase 3 test-comparison checks
 
 Checkpoint hashes, saved validation predictions, frozen input fingerprints, cross-split normalized question separation, all 100 baseline/test IDs and labels, archived baseline metric recomputation, confusion-matrix totals and error counts passed. Transformer test scores are 80% accuracy / 0.7551 macro-F1. The evaluator performed inference only. It reused the declared 128-token cap and recorded truncation flags for later error analysis.
+
+
+### Phase 3 PDF delivery (9 December 2026)
+
+The standalone `reports/phase3-report.pdf` is four pages. The cumulative `reports/project-report.pdf` is ten pages: the existing six Phase 1-2 pages are preserved, and Phase 3 occupies pages 7-10. Training settings, validation/test distinctions, all three confusion matrices, representative mistakes, reproduction instructions, AI disclosure and delivery limits are included. Page images were inspected for layout and tables. A hosted trained-weight link, personal code explanation and final submission remain outstanding; no score, test label or model was changed.

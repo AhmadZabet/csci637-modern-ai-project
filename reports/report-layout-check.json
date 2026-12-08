@@ -3,5 +3,22 @@
   "scripts_passed": 7,
   "generated_json_unchanged": true,
   "extra_markdown_reports": 0,
-  "scope": "Report-output routing check after prior fresh-environment data reproduction."
+  "scope": "Report-output routing check after prior fresh-environment data reproduction.",
+  "phase3_pdf_check": {
+    "date": "2026-12-09",
+    "standalone_pages": 4,
+    "cumulative_pages": 10,
+    "existing_six_pages_text_unchanged": true,
+    "new_pages_visually_inspected": true,
+    "checks": [
+      "Table and paragraph layout",
+      "Page numbering and section transitions",
+      "Reported metrics match stored experiment records",
+      "Copied PDF byte hashes match inspected files"
+    ],
+    "files_sha256": {
+      "phase3-report.pdf": "e5eea5bd174a690d2e811d716b8d1b589a8b36ac193f7c00fdd21a2dad1dbbe9",
+      "project-report.pdf": "9c1497481f34334d18b6e6d581bad3b55d436b32a5b87dfeec16f8dce1f68ebb"
+    }
+  }
 }

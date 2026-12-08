@@ -1,7 +1,7 @@
 {
   "phase": "Phase 3 transformer fine-tuning",
   "created_date": "2026-12-09",
-  "status": "frozen_test_and_error_analysis_completed_pdf_weights_delivery_pending",
+  "status": "training_test_analysis_and_pdfs_completed_weights_link_and_submission_pending",
   "task": "Four-class science question subject classification",
   "classes": [
     "Biology",
@@ -84,7 +84,13 @@
   },
   "deliverables": {
     "model": "models/phase3_transformer/ (ignored by Git)",
-    "report": "2-4 page Phase 3 section and standalone PDF",
+    "report": {
+      "standalone": "reports/phase3-report.pdf",
+      "pages": 4,
+      "cumulative": "reports/project-report.pdf",
+      "cumulative_pages": 10,
+      "phase3_pages": "7-10"
+    },
     "weights_link": "Pending trained artifact and hosting choice; do not commit weight binaries.",
     "release_tag": "phase-3 after completed review/submission; keep previous tags unchanged."
   },

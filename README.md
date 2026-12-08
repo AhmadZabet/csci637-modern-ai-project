@@ -2,16 +2,17 @@
 
 Ahmad Zabet | CSCI637 | Dr. Maysaa Khalil | Fall 2026
 
-## Current status: Phase 3 analysis, 9 December 2026
+## Current status: Phase 3 reporting, 9 December 2026
 
-**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. Phase 3 PDFs, linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
+**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. The four-page Phase 3 PDF and ten-page cumulative PDF are prepared and visually checked. Linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
 
 ## Reports and records
 
 | File | Purpose |
 |---|---|
 | [Phase 2 report](reports/phase2-report.pdf) | Three-page revised experiment, original comparison, provenance and limitations |
-| [Cumulative report](reports/project-report.pdf) | Phase 1 on pages 1-3; revised Phase 2 on pages 4-6 |
+| [Phase 3 report](reports/phase3-report.pdf) | Four-page transformer experiment, comparison, error analysis and limitations |
+| [Cumulative report](reports/project-report.pdf) | Phase 1: pages 1-3; revised Phase 2: pages 4-6; Phase 3: pages 7-10 |
 | [Methodology](reports/methodology.md) | Protocol, targets, model searches and historical decisions |
 | [Dataset datasheet](reports/dataset-datasheet.md) | Source, license, sampling, label provenance and known biases |
 | [Evaluation](reports/evaluation.md) | Original evaluation, revised scores and confusion matrices |
@@ -100,3 +101,8 @@ Next: categorize mistakes with representative source-linked examples, prepare th
 ### Phase 3 error analysis completed
 
 All 20 BERT-Mini mistakes now have a source-linked primary category and an interpretation in `reports/phase3_error_analysis.json`. Counts: 11 overlapping-subject, four limited-context and five specialized-topic-routing errors. These are AI editorial judgments after scoring, not causal proof or new student approvals. See `reports/evaluation.md` for examples and cross-model comparisons. No test input was truncated. Next: prepare the Phase 3 PDF and cumulative report, then arrange the trained-weight link and submission.
+
+
+### Phase 3 PDF delivery (9 December 2026)
+
+The standalone `reports/phase3-report.pdf` is four pages. The cumulative `reports/project-report.pdf` is ten pages: the existing six Phase 1-2 pages are preserved, and Phase 3 occupies pages 7-10. Training settings, validation/test distinctions, all three confusion matrices, representative mistakes, reproduction instructions, AI disclosure and delivery limits are included. Page images were inspected for layout and tables. A hosted trained-weight link, personal code explanation and final submission remain outstanding; no score, test label or model was changed.

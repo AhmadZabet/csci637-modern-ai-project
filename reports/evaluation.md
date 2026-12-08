@@ -1,6 +1,6 @@
 # Evaluation and personal review
 
-**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. Phase 3 PDFs, linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
+**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. The four-page Phase 3 PDF and ten-page cumulative PDF are prepared and visually checked. Linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
 
 
 Updated 17 November 2026. The main set remains data/evaluation/phase1_evaluation_v2.json with 100 labeled questions. The separate data/evaluation/challenge_cases.json contains 24 AI-authored cases and is excluded from classifier fitting and tuning. Paraphrases share parent evaluation groups. No-evidence cases are controlled empty-context tests. Out-of-scope cases test scope redirection. Their small counts require reporting successes as counts and percentages.
@@ -1628,3 +1628,8 @@ Representative examples:
 There are 13 questions all three models misclassify. BERT-Mini misclassifies 7 questions that both baselines classify correctly, and correctly classifies 9 questions both baselines miss. These intersections describe different error sets; the net accuracy advantage does not mean every baseline mistake was fixed.
 
 Earth and Space Science contributes 9 of the 20 transformer errors; six of its 18 test questions are predicted as Physics. Biology contributes four errors, Chemistry five and Physics two. No test question exceeded 128 tokens, so truncation does not explain the observed test mistakes. Classifier inference used questions only; answers and passages were consulted solely for this analysis. The 85% accuracy and 0.80 macro-F1 targets remain unmet. Error analysis is complete; Phase 3 PDF delivery, a trained-weight link and submission remain pending. No further tuning uses this test set.
+
+
+### Phase 3 PDF delivery (9 December 2026)
+
+The standalone `reports/phase3-report.pdf` is four pages. The cumulative `reports/project-report.pdf` is ten pages: the existing six Phase 1-2 pages are preserved, and Phase 3 occupies pages 7-10. Training settings, validation/test distinctions, all three confusion matrices, representative mistakes, reproduction instructions, AI disclosure and delivery limits are included. Page images were inspected for layout and tables. A hosted trained-weight link, personal code explanation and final submission remain outstanding; no score, test label or model was changed.
