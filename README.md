@@ -2,13 +2,9 @@
 
 Ahmad Zabet | CSCI637 | Dr. Maysaa Khalil | Fall 2026
 
-## Current status: revised Phase 2, 8 December 2026
+## Current status: Phase 3 analysis, 9 December 2026
 
-The 8 December correction now uses 1,014 training and 207 validation questions, with 100 unchanged test questions. Training provenance: 653 recorded human-confirmed labels and 361 AI-reviewed labels. Validation provenance: 39 human-confirmed and 168 AI-reviewed. Both revised models receive the same training-only balanced sample weights. Revised test results are LR 77% accuracy / 0.7148 macro-F1 and MLP 78% / 0.7293, compared with original 53% / 0.4104 and 53% / 0.3561. Targets remain unmet. The prior test was already observed, so these are post-feedback results.
-
-AI review was performed directly by Codex in this chat: question-first proposals followed by source-context self-review, not a separate independent model/API. The ledger contains 570 judgments (520 accepts, nine revised subjects, 41 exclusions); 74 expansion exclusions include 33 earlier student-approved exclusions. Existing approvals are preserved; new AI decisions are not attributed to Ahmad. No new formal manual accuracy audit was performed or 200-item-compliance claim inferred. Stored labels and judgments are reproducible editorial inputs, not expert ground truth. Ahmad reported the classroom allowance for AI judging; no written policy was independently retrieved.
-
-Phase 3 experiment setup is recorded; transformer training has not started. Remaining: Ahmad's code-explanation review and commit/upload of these corrections. No more bulk manual label-approval batches are required by this workflow.
+**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. Phase 3 PDFs, linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
 
 ## Reports and records
 
@@ -100,3 +96,7 @@ The validation-selected BERT-Mini checkpoint was scored on the same 100 question
 This reloads and verifies the selected transformer artifacts and validation predictions, checks the fixed test IDs/fingerprint, recomputes archived baseline metrics from their predictions and scores the transformer without training. All model artifacts and the baseline report remain unchanged. Reports are saved in reports/phase3_test_comparison.json, including per-class metrics, confusion matrices, prediction/error IDs, target checks and token-truncation counts. The evaluation script keeps its Phase 2 options; --transformer requires the Phase 3 environment.
 
 Next: categorize mistakes with representative source-linked examples, prepare the 2-4 page Phase 3 report, host/link trained weights and complete submission. No further tuning will use this test set.
+
+### Phase 3 error analysis completed
+
+All 20 BERT-Mini mistakes now have a source-linked primary category and an interpretation in `reports/phase3_error_analysis.json`. Counts: 11 overlapping-subject, four limited-context and five specialized-topic-routing errors. These are AI editorial judgments after scoring, not causal proof or new student approvals. See `reports/evaluation.md` for examples and cross-model comparisons. No test input was truncated. Next: prepare the Phase 3 PDF and cumulative report, then arrange the trained-weight link and submission.

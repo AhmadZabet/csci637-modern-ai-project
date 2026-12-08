@@ -1,6 +1,6 @@
 # Evaluation and personal review
 
-**Latest status, 8 December 2026:** The 8 December correction now uses 1,014 training and 207 validation questions, with 100 unchanged test questions. Training provenance: 653 recorded human-confirmed labels and 361 AI-reviewed labels. Validation provenance: 39 human-confirmed and 168 AI-reviewed. Both revised models receive the same training-only balanced sample weights. Revised test results are LR 77% accuracy / 0.7148 macro-F1 and MLP 78% / 0.7293, compared with original 53% / 0.4104 and 53% / 0.3561. Targets remain unmet. The prior test was already observed, so these are post-feedback results. Historical sections below preserve previous stages; their pending-review statements are superseded by this update.
+**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. Phase 3 PDFs, linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
 
 
 Updated 17 November 2026. The main set remains data/evaluation/phase1_evaluation_v2.json with 100 labeled questions. The separate data/evaluation/challenge_cases.json contains 24 AI-authored cases and is excluded from classifier fitting and tuning. Paraphrases share parent evaluation groups. No-evidence cases are controlled empty-context tests. Out-of-scope cases test scope redirection. Their small counts require reporting successes as counts and percentages.
@@ -1603,4 +1603,28 @@ BERT-Mini confusion matrix; rows=true, columns=predicted:
 | Physics | 0 | 2 | 17 | 0 |
 | Earth and Space Science | 2 | 1 | 6 | 9 |
 
-The transformer made 20 subject errors. 0 test questions exceeded the 128-token model input cap. The split remains curated and previously observed in Phase 2; AI-reviewed training/validation labels and single-seed selection limit conclusions. These are classification metrics, not answer correctness or retrieval metrics. A categorized error analysis with representative examples is still required.
+The transformer made 20 subject errors. 0 test questions exceeded the 128-token model input cap. The split remains curated and previously observed in Phase 2; AI-reviewed training/validation labels and single-seed selection limit conclusions. These are classification metrics, not answer correctness or retrieval metrics. The categorized analysis with representative examples is recorded in the following Phase 3 error-analysis section.
+
+## Phase 3 error analysis (9 December 2026)
+
+All 20 BERT-Mini mistakes were inspected using their questions, fixed reference labels and supporting source context. Categories are post-test Codex editorial interpretations, not independently validated causes. Each error has one primary category; conceptual overlap is possible. No test label, question, prediction, model or score was changed.
+
+| Primary category | Transformer errors |
+|---|---:|
+| limited subject context | 4 |
+| specialized topic routing | 5 |
+| overlapping subject content | 11 |
+
+The overlapping-subject category covers questions containing cross-disciplinary concepts. Limited-context items omit the subject frame supplied by their passage. Specialized-topic routing records misclassification despite a domain term, without proving the model lacks that vocabulary. Machine-readable definitions, all 20 explanations, source IDs and baseline predictions are in `reports/phase3_error_analysis.json`.
+
+Representative examples:
+
+| Evaluation ID | Question | Fixed reference → BERT-Mini | Interpretation |
+|---|---|---|---|
+| sciq_test_00076 | The lens and other parts of the eye work together to focus a real image on what eye structure? | Biology → Physics | Anatomy and optics overlap; both baselines predict Biology. |
+| sciq_test_00036_adapted_v2 | In which unit is heat energy measured? | Chemistry → Physics | The question omits the passage's chemical-reaction context. Ahmad's retained Chemistry reference is unchanged; all three models predict Physics. |
+| sciq_test_00234 | A solenoid wrapped around a bar of iron or other ferromagnetic material forms what? | Physics → Chemistry | Electromagnetism is routed to Chemistry; both baselines predict Earth and Space Science. No causal attribution is established. |
+
+There are 13 questions all three models misclassify. BERT-Mini misclassifies 7 questions that both baselines classify correctly, and correctly classifies 9 questions both baselines miss. These intersections describe different error sets; the net accuracy advantage does not mean every baseline mistake was fixed.
+
+Earth and Space Science contributes 9 of the 20 transformer errors; six of its 18 test questions are predicted as Physics. Biology contributes four errors, Chemistry five and Physics two. No test question exceeded 128 tokens, so truncation does not explain the observed test mistakes. Classifier inference used questions only; answers and passages were consulted solely for this analysis. The 85% accuracy and 0.80 macro-F1 targets remain unmet. Error analysis is complete; Phase 3 PDF delivery, a trained-weight link and submission remain pending. No further tuning uses this test set.

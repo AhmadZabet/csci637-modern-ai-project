@@ -1,7 +1,7 @@
 {
   "phase": "Phase 3 transformer fine-tuning",
   "created_date": "2026-12-09",
-  "status": "frozen_test_evaluation_completed_error_analysis_and_delivery_pending",
+  "status": "frozen_test_and_error_analysis_completed_pdf_weights_delivery_pending",
   "task": "Four-class science question subject classification",
   "classes": [
     "Biology",
@@ -101,5 +101,6 @@
   },
   "selection_frozen": "Checkpoint selected before Phase 3 test scoring. Do not tune using future test results.",
   "test_comparison": "reports/phase3_test_comparison.json",
-  "test_scores_observed": "No further model tuning or checkpoint changes after the recorded Phase 3 test comparison."
+  "test_scores_observed": "No further model tuning or checkpoint changes after the recorded Phase 3 test comparison.",
+  "error_analysis": "reports/phase3_error_analysis.json"
 }
