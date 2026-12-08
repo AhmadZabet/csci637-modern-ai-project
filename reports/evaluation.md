@@ -1573,3 +1573,34 @@ Rows=true, columns=predicted.
 | Chemistry | 4 | 12 | 3 | 0 |
 | Physics | 1 | 2 | 15 | 1 |
 | Earth and Space Science | 7 | 0 | 3 | 8 |
+
+
+## Phase 3 fixed-test comparison (9 December 2026)
+
+The validation-selected BERT-Mini checkpoint was scored on the same 100 question IDs, order and subject labels as the revised Phase 2 baselines. Its test accuracy is 80% (80 correct) and macro-F1 is 0.7551, versus LR 77% / 0.7148 and MLP 78% / 0.7293. No fitting, checkpoint selection or tuning occurred during scoring. BERT-Mini has the highest scores on this set, but a two/three-question advantage on 100 curated examples with one seed does not establish robust statistical superiority. The stated 85% accuracy and 0.80 macro-F1 targets remain unmet. Validation accuracy 85.51% was a model-selection result, not its test accuracy.
+
+| Model | Test accuracy | Test macro-F1 |
+|---|---:|---:|
+| Logistic regression | 77.00% | 0.7148 |
+| MLP | 78.00% | 0.7293 |
+| BERT-Mini | 80.00% | 0.7551 |
+
+BERT-Mini per-subject test results:
+
+| Subject | Precision | Recall | F1 | Support |
+|---|---:|---:|---:|---:|
+| Biology | 0.930 | 0.909 | 0.920 | 44 |
+| Chemistry | 0.778 | 0.737 | 0.757 | 19 |
+| Physics | 0.607 | 0.895 | 0.723 | 19 |
+| Earth and Space Science | 0.818 | 0.500 | 0.621 | 18 |
+
+BERT-Mini confusion matrix; rows=true, columns=predicted:
+
+| Subject | Biology | Chemistry | Physics | Earth and Space Science |
+|---|---:|---:|---:|---:|
+| Biology | 40 | 1 | 1 | 2 |
+| Chemistry | 1 | 14 | 4 | 0 |
+| Physics | 0 | 2 | 17 | 0 |
+| Earth and Space Science | 2 | 1 | 6 | 9 |
+
+The transformer made 20 subject errors. 0 test questions exceeded the 128-token model input cap. The split remains curated and previously observed in Phase 2; AI-reviewed training/validation labels and single-seed selection limit conclusions. These are classification metrics, not answer correctness or retrieval metrics. A categorized error analysis with representative examples is still required.

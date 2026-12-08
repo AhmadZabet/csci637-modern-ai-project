@@ -1,0 +1,1446 @@
+{
+  "stage": "fixed_test_comparison_no_further_tuning",
+  "evaluation_date": "2026-12-09",
+  "task": "Four-class science question subject classification",
+  "sizes": {
+    "train": 1014,
+    "validation": 207,
+    "test": 100
+  },
+  "data_sha256": "44763685f4c2570ee863cd8c086aef52f05cfd1d10815c0e3eeabe424e5cf835",
+  "test_model_fields_sha256": "a693a5c19c4b2de4dbadd29f38aa0fe5f0af454b72a0420d22ddbb0ad51b411b",
+  "base_model": {
+    "name": "prajjwal1/bert-mini",
+    "revision": "5e123abc2480f0c4b4cac186d3b3f09299c258fc",
+    "license": "MIT (model card metadata)",
+    "source": "https://huggingface.co/prajjwal1/bert-mini",
+    "architecture": "4 BERT encoder layers, hidden size 256; new four-class head",
+    "reason": "Compact pretrained BERT-family encoder for CPU training on a 16 GB laptop.",
+    "parameters_with_classifier": 11171588,
+    "files_sha256": {
+      "config.json": "d32ac9faf7e47097bea0395fd2e0cc8afc9ce038ad7fa41bdffa37386972b524",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "pytorch_model.bin": "f7902e759e678cf77852a40a710e79bb83acb475c44c177773246d610818a5db"
+    }
+  },
+  "selected_transformer": {
+    "learning_rate": 5e-05,
+    "epoch": 6,
+    "model_sha256": "98583bd2dda2644881717e200e8c4b3b86602cf7d2e215020c2e552821424cd8"
+  },
+  "checkpoint_file_sha256": {
+    "config.json": "ca7aaac4cace1684b88a805521356dcea97ca2a894899e3c86a7d7dfd2e28b43",
+    "model.safetensors": "98583bd2dda2644881717e200e8c4b3b86602cf7d2e215020c2e552821424cd8",
+    "tokenizer.json": "2fc687b11de0bc1b3d8348f92e3b49ef1089a621506c7661fbf3248fcd54947e",
+    "tokenizer_config.json": "d5f198fc6bb21d1aebcc77d587eb6a5cf03f836e75ecea827fbfb5298491e63c",
+    "training_manifest.json": "9439d17c41ecb117b60013a0dcd7e68295670e496355899d0d9352528517bd35"
+  },
+  "baseline_report_sha256": "6a13c7bcffc6839ca4314d7712346254d5826dc446dd6a2d35480cbca38c3499",
+  "baseline_source": "Archived revised-baseline predictions, verified against identical test IDs/labels and recomputed metrics.",
+  "results": {
+    "classical": {
+      "accuracy": 0.77,
+      "macro_f1": 0.7148306892971528,
+      "per_class": {
+        "Biology": {
+          "precision": 0.7818181818181819,
+          "recall": 0.9772727272727273,
+          "f1-score": 0.8686868686868687,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.8461538461538461,
+          "recall": 0.5789473684210527,
+          "f1-score": 0.6875,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.6818181818181818,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.7317073170731707,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.5714285714285714,
+          "support": 18.0
+        },
+        "accuracy": 0.77,
+        "macro avg": {
+          "precision": 0.7774475524475524,
+          "recall": 0.6975345560871877,
+          "f1-score": 0.7148306892971528,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7783146853146853,
+          "recall": 0.77,
+          "f1-score": 0.7547287553232676,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          11,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          15,
+          1
+        ],
+        [
+          6,
+          0,
+          4,
+          8
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    },
+    "neural": {
+      "accuracy": 0.78,
+      "macro_f1": 0.7293470418470418,
+      "per_class": {
+        "Biology": {
+          "precision": 0.7818181818181819,
+          "recall": 0.9772727272727273,
+          "f1-score": 0.8686868686868687,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.8571428571428571,
+          "recall": 0.631578947368421,
+          "f1-score": 0.7272727272727273,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.7142857142857143,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.75,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.5714285714285714,
+          "support": 18.0
+        },
+        "accuracy": 0.78,
+        "macro avg": {
+          "precision": 0.7883116883116883,
+          "recall": 0.7106924508240298,
+          "f1-score": 0.7293470418470418,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7865714285714286,
+          "recall": 0.78,
+          "f1-score": 0.7657611832611831,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          12,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          15,
+          1
+        ],
+        [
+          7,
+          0,
+          3,
+          8
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    },
+    "majority_reference": {
+      "accuracy": 0.44,
+      "macro_f1": 0.1527777777777778,
+      "per_class": {
+        "Biology": {
+          "precision": 0.44,
+          "recall": 1.0,
+          "f1-score": 0.6111111111111112,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 18.0
+        },
+        "accuracy": 0.44,
+        "macro avg": {
+          "precision": 0.11,
+          "recall": 0.25,
+          "f1-score": 0.1527777777777778,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.1936,
+          "recall": 0.44,
+          "f1-score": 0.26888888888888896,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    },
+    "transformer": {
+      "accuracy": 0.8,
+      "macro_f1": 0.7550977242833442,
+      "per_class": {
+        "Biology": {
+          "precision": 0.9302325581395349,
+          "recall": 0.9090909090909091,
+          "f1-score": 0.9195402298850575,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.7777777777777778,
+          "recall": 0.7368421052631579,
+          "f1-score": 0.7567567567567568,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.6071428571428571,
+          "recall": 0.8947368421052632,
+          "f1-score": 0.723404255319149,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.8181818181818182,
+          "recall": 0.5,
+          "f1-score": 0.6206896551724138,
+          "support": 18.0
+        },
+        "accuracy": 0.8,
+        "macro avg": {
+          "precision": 0.783333752810497,
+          "recall": 0.7601674641148325,
+          "f1-score": 0.7550977242833442,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.8197099734890433,
+          "recall": 0.8,
+          "f1-score": 0.7975524313748817,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          40,
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          14,
+          4,
+          0
+        ],
+        [
+          0,
+          2,
+          17,
+          0
+        ],
+        [
+          2,
+          1,
+          6,
+          9
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    }
+  },
+  "predictions": [
+    {
+      "id": "sciq_test_00566_adapted_v2",
+      "question": "According to the passage, what maximum depth in meters can the photic zone reach?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 19,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00234",
+      "question": "A solenoid wrapped around a bar of iron or other ferromagnetic material forms what?",
+      "true_subject": "Physics",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 23,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00309",
+      "question": "The amniotic egg is a shared ancestral character for which clade?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00171",
+      "question": "What is the protein in red blood cells which transports oxygen around the body?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 17,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00337",
+      "question": "Salicylic acid is used in the synthesis of acetylsalicylic acid, or more commonly called?",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 26,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00521",
+      "question": "What term means the set of processes by which metals are extracted from their ores and converted to more useful forms?",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 25,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00096",
+      "question": "Water can be broken down into hydrogen and oxygen gases by the addition of what?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 18,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00782_adapted_v2",
+      "question": "What type of plate boundary forms where two plates slide past each other?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Physics",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00077",
+      "question": "What is required to move or change matter from one state to another?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00164_adapted_v2",
+      "question": "According to the passage, myofibrils run the entire length of which type of muscle fiber?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 23,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00785",
+      "question": "What is the eighth planet from our sun?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 11,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00833",
+      "question": "All types of cells are enclosed by what?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 11,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00175",
+      "question": "At a synapse, what objects are released to carry a nerve impulse from one neuron to the next?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 25,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00036_adapted_v2",
+      "question": "In which unit is heat energy measured?",
+      "true_subject": "Chemistry",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 10,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00259",
+      "question": "What process, which is in many ways the opposite of photosynthesis, shows the interdependence of producers and consumers?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 29,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00899_adapted_v2",
+      "question": "Which theory, in its ideal-gas model, neglects intermolecular interactions between gas particles?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 23,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00548",
+      "question": "What term is used to describe is the spontaneous emission of particles and radiation from atomic nuclei?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 20,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00210",
+      "question": "What type of eclipse happens when a full moon moves through earth's shadow?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 18,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00798",
+      "question": "Free fatty acids are carboxylic acids that contain long chains of what?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 18,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00584",
+      "question": "How do multicellular organisms grow in size?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 11,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00297",
+      "question": "What can we learn about a wave by finding the product of the wavelength and frequency?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 19,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00268",
+      "question": "Traits may also be controlled by multiple alleles or multiple what?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00510",
+      "question": "What is made of molecules of many different gases, and is something we usually can’t see, taste, or smell; we can only feel it when it moves?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 36,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00448",
+      "question": "What hormone secreted by the pineal gland controls sleep-wake cycles and several other processes?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 21,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00920",
+      "question": "In the grand canyon, the same rock layers are visible on opposite sides of the canyon and were deposited simultaneously, which is an example of what?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 31,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00968",
+      "question": "The first two electrons in lithium fill the 1s orbital and have the same sets of four what as the two electrons in helium?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 28,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00421",
+      "question": "Paramecium possess tiny hair-like cilia that help them do what?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 19,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00093",
+      "question": "Skeletal muscles are attached to the skeleton by tough connective tissues called what?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 17,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00211",
+      "question": "Dynamite is an example of what type of potential energy?",
+      "true_subject": "Chemistry",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 13,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00089",
+      "question": "What is the diffusion of water through a semipermeable membrane down its concentration gradient",
+      "true_subject": "Biology",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Biology",
+      "token_count_before_truncation": 19,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00599_adapted_v2",
+      "question": "What is the specific name for water loss as vapor from plants through leaf stomata?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 20,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00321",
+      "question": "Ecological succession refers to the change in the numbers and types of species that live in what groups?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 21,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00324",
+      "question": "The number of what subatomic particles determines an element’s atomic number and is used to distinguish one element from another?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 27,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00888",
+      "question": "What term describes the distance between two corresponding points on adjacent waves?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00131",
+      "question": "What disease characterized by the extreme swelling of the limbs is caused by infection with a type of roundworm?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 23,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00452",
+      "question": "What is the female reproductive structure of a flower?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 12,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00916",
+      "question": "Under what type of conditions can populations grow exponentially?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 13,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00447",
+      "question": "Matter undergoing chemical reactions and physical changes can release or absorb heat. a change that releases heat is called what?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Physics",
+      "token_count_before_truncation": 24,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00353_adapted_v2",
+      "question": "According to the passage, which nuclear process produces smaller nuclei, additional neutrons, and heat?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 21,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00115",
+      "question": "What disease occurs when the cell cycle is no longer regulated?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00169",
+      "question": "What broad animal group is thought to have evolved from theropod dinosaurs around 150 million years ago?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 22,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00258",
+      "question": "When a stream or river slows down, it starts dropping its what?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 17,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00319",
+      "question": "A thermite reaction is thermodynamically spontaneous, and because it is associated with a significant release of heat, it is regarded as what?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 34,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00373",
+      "question": "Some types of minerals form balls called what?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 11,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00707",
+      "question": "What type of mirror is shaped like the outside of a bowl?",
+      "true_subject": "Physics",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Physics",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00370",
+      "question": "There are 20 different common amino acids needed to make what organic compound?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00264",
+      "question": "The chemical and/or physical agents that cause mutations are called what?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00873",
+      "question": "Temperature and precipitation determine the types of what that can grow in an area, in turn affecting the animals that live there?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 26,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00144",
+      "question": "What opens two strands of dna?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 9,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00863_adapted_v2",
+      "question": "In the introductory aqueous-solution context of the passage, a pH above 7 indicates which option?",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 23,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00019",
+      "question": "What term means the amount of water vapor in the air?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Physics",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00505",
+      "question": "What are the small molecules or proteins produced by bacteria that regulate gene expression?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 17,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00638",
+      "question": "The basic voltaic cell variations are the dry cell and the what?",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00585",
+      "question": "What symbol is used to indicate directionality in chemical reactions?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00148",
+      "question": "What are classified by climatic factors and types of primary producers?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00811",
+      "question": "Which part of the atmosphere do greenhouse gasses trap heat in?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00417_adapted_v2",
+      "question": "What name is given to the substances formed by a chemical reaction?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00110_adapted_v2",
+      "question": "Which specialized branch of biology studies interactions among organisms and their environment?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00076",
+      "question": "The lens and other parts of the eye work together to focus a real image on what eye structure?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Physics",
+      "token_count_before_truncation": 22,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00128_adapted_v2",
+      "question": "In the prokaryotic/eukaryotic distinction described in the passage, which cell category lacks a nucleus?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 26,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00611",
+      "question": "The cell membrane consists of two layers of what?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 12,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00228",
+      "question": "What gas is released when dead organisms and other organic materials decompose?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 17,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00865",
+      "question": "What are located along convergent and divergent plate boundaries?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00773",
+      "question": "What form of matter has a fixed volume but not a fixed shape?",
+      "true_subject": "Physics",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Physics",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00153",
+      "question": "Approximately 20% of the atmosphere is made of which element?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00214",
+      "question": "The lattice energy is usually the most important energy factor in determining the stability of what?",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Physics",
+      "token_count_before_truncation": 19,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00680",
+      "question": "What is the term for materials that have both a defined shape and a defined volume?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 19,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00220",
+      "question": "Animals are classified according to morphological and developmental characteristics, such as a body plan. with the exception of sponges, the animal body plan is symmetrical. this means that their distribution of body parts is balanced along this?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 45,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00242",
+      "question": "What is the term for the preserved remains or traces of organisms that lived in the past?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 20,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00489",
+      "question": "The medium moves back and forth in the same direction as the wave in what type of wave?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 21,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00186",
+      "question": "Where on a jellyfish is the mouth opening located?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 13,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00105",
+      "question": "Anything moving has what type of energy?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 10,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00177_adapted_v2",
+      "question": "An object has an applied force and an opposing frictional force along one line, with all other forces balanced. What is the applied force minus friction?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 32,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00332",
+      "question": "The left atrium receives oxygen-rich blood from which organs?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00744",
+      "question": "Reactants may also be present in such low concentrations that it is unlikely they will meet and do what?",
+      "true_subject": "Chemistry",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 23,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00021",
+      "question": "Presence of a cell wall, large central vacuole, and organelles called plastids distinguish what type of cell?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 27,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00960",
+      "question": "Where do t cells mature?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 8,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00308",
+      "question": "What kind of rock layer makes up the bottom of an aquifer?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 17,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00862",
+      "question": "Hepatitis b is inflammation of which organ?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 10,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00506",
+      "question": "Channel proteins form what in the membrane?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 10,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00235",
+      "question": "Enzymes can catalyze up to several million reactions per what?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00736",
+      "question": "What is the separation of ions that occurs when a solid ionic compound dissolves?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 18,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00403",
+      "question": "The amount of heat required to raise a single mass unit of a substance by a single temperature unit is known as what?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 26,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00465_adapted_v2",
+      "question": "Which property of the fiber and its surrounding coating must be appropriately chosen to permit total internal reflection?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 21,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00245",
+      "question": "The force of attraction between a positively charged metal ion and the valence electrons it shares with other ions of the metal is called?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 28,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00770",
+      "question": "No charge is actually created or destroyed when charges are separated as we have been discussing. rather, existing charges are moved about. in fact, in all situations the total amount of charge is always this?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 42,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00239",
+      "question": "What makes up the dense outer layer of bones?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 12,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00698_adapted_v2",
+      "question": "Two wires have the same material, length and temperature. Which property is greater for the narrower wire?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 22,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00603",
+      "question": "What is the only animal phyla that does not consist exclusively of invertebrates?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 17,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00723",
+      "question": "What do you call materials able to conduct electricity with 100% efficiency, meaning that no energy is lost during the electrical transmission?",
+      "true_subject": "Physics",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Physics",
+      "token_count_before_truncation": 27,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00714",
+      "question": "What type of organism generally lives in or on its host?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00272",
+      "question": "If the dna from all 46 chromosomes in a human cell nucleus was laid out end to end, it would measure approximately how long?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 28,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00450",
+      "question": "What two types of tissue compose most of the non-pregnant and non-lactating female breast?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 23,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00860",
+      "question": "What element is present in all organic molecules?",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry",
+      "transformer": "Chemistry",
+      "token_count_before_truncation": 11,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00139",
+      "question": "What are the smallest structural and functional unit of all living organisms?",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology",
+      "transformer": "Biology",
+      "token_count_before_truncation": 15,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00414_adapted_v2",
+      "question": "Which telescope category is defined by detecting radio waves?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 12,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00189_adapted_v2",
+      "question": "What distance unit is defined as the distance light travels in one year?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 16,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00218",
+      "question": "In astronomy, what are so dense that not even light can escape their gravity?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Biology",
+      "transformer": "Physics",
+      "token_count_before_truncation": 18,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00805",
+      "question": "What do we call a simple machine that consists of a rope and grooved wheel?",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics",
+      "transformer": "Physics",
+      "token_count_before_truncation": 19,
+      "truncated": false
+    },
+    {
+      "id": "sciq_test_00746",
+      "question": "What is the term for what the earth rotates on?",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science",
+      "transformer": "Earth and Space Science",
+      "token_count_before_truncation": 14,
+      "truncated": false
+    }
+  ],
+  "error_ids": {
+    "classical": [
+      "sciq_test_00566_adapted_v2",
+      "sciq_test_00234",
+      "sciq_test_00337",
+      "sciq_test_00521",
+      "sciq_test_00036_adapted_v2",
+      "sciq_test_00510",
+      "sciq_test_00920",
+      "sciq_test_00211",
+      "sciq_test_00089",
+      "sciq_test_00373",
+      "sciq_test_00707",
+      "sciq_test_00863_adapted_v2",
+      "sciq_test_00019",
+      "sciq_test_00638",
+      "sciq_test_00773",
+      "sciq_test_00214",
+      "sciq_test_00242",
+      "sciq_test_00744",
+      "sciq_test_00308",
+      "sciq_test_00723",
+      "sciq_test_00414_adapted_v2",
+      "sciq_test_00189_adapted_v2",
+      "sciq_test_00218"
+    ],
+    "neural": [
+      "sciq_test_00566_adapted_v2",
+      "sciq_test_00234",
+      "sciq_test_00337",
+      "sciq_test_00521",
+      "sciq_test_00036_adapted_v2",
+      "sciq_test_00510",
+      "sciq_test_00920",
+      "sciq_test_00211",
+      "sciq_test_00089",
+      "sciq_test_00373",
+      "sciq_test_00707",
+      "sciq_test_00019",
+      "sciq_test_00638",
+      "sciq_test_00773",
+      "sciq_test_00214",
+      "sciq_test_00242",
+      "sciq_test_00744",
+      "sciq_test_00308",
+      "sciq_test_00723",
+      "sciq_test_00414_adapted_v2",
+      "sciq_test_00189_adapted_v2",
+      "sciq_test_00218"
+    ],
+    "transformer": [
+      "sciq_test_00566_adapted_v2",
+      "sciq_test_00234",
+      "sciq_test_00782_adapted_v2",
+      "sciq_test_00036_adapted_v2",
+      "sciq_test_00899_adapted_v2",
+      "sciq_test_00510",
+      "sciq_test_00211",
+      "sciq_test_00447",
+      "sciq_test_00373",
+      "sciq_test_00370",
+      "sciq_test_00873",
+      "sciq_test_00019",
+      "sciq_test_00638",
+      "sciq_test_00148",
+      "sciq_test_00076",
+      "sciq_test_00214",
+      "sciq_test_00242",
+      "sciq_test_00414_adapted_v2",
+      "sciq_test_00189_adapted_v2",
+      "sciq_test_00218"
+    ]
+  },
+  "truncation": {
+    "max_tokens": 128,
+    "test_questions_truncated": 0
+  },
+  "acceptance_targets": {
+    "classical": {
+      "accuracy_at_least_0.85": false,
+      "macro_f1_at_least_0.80": false
+    },
+    "neural": {
+      "accuracy_at_least_0.85": false,
+      "macro_f1_at_least_0.80": false
+    },
+    "transformer": {
+      "accuracy_at_least_0.85": false,
+      "macro_f1_at_least_0.80": false
+    }
+  },
+  "limitations": [
+    "The original curated test set had already been observed in Phase 2; this is a fixed-set follow-up comparison.",
+    "One seed and only 100 test questions do not establish robust statistical superiority.",
+    "Frozen training/validation labels include same-model AI self-review and recorded human confirmations.",
+    "All classifiers use question text only, but TF-IDF and pretrained BERT representations differ; BERT truncates at 128 tokens.",
+    "No answer-generation, retrieval, learning-outcome evaluation or further test-guided tuning."
+  ]
+}

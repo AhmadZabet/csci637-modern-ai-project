@@ -62,7 +62,7 @@ SciQ by Johannes Welbl, Nelson F. Liu and Matt Gardner, *Crowdsourcing Multiple 
 
 ## Phase 3 progress
 
-The checked experiment setup is in data/annotations/phase3_experiment.json. Phase 3 uses a separate Python 3.12 environment (.venv-phase3), the pinned BERT-Mini checkpoint, and exactly the corrected Phase 2 splits. Environment and pinned-checkpoint setup checks passed. BERT-Mini is now fine-tuned and validation-selected. Phase 3 test comparison and hosted weight delivery remain unfinished.
+The checked experiment setup is in data/annotations/phase3_experiment.json. Phase 3 uses a separate Python 3.12 environment (.venv-phase3), the pinned BERT-Mini checkpoint, and exactly the corrected Phase 2 splits. Environment and pinned-checkpoint setup checks passed. BERT-Mini is now fine-tuned and validation-selected. Phase 3 test comparison is complete; categorized error analysis, reports and hosted-weight delivery remain unfinished.
 
 ### Phase 3 environment and commands
 
@@ -82,3 +82,21 @@ The completed fine-tuning command is `.\.venv-phase3\Scripts\python.exe src\trai
 BERT-Mini full fine-tuning completed on the fixed 1,014 training questions. Both declared learning rates ran for six epochs each. The selected checkpoint uses learning rate 5e-05 and epoch 6, with validation accuracy 85.51% and macro-F1 0.8162 on 207 questions. Selection used macro-F1, then accuracy, then the declared iteration order. The saved tokenizer/model reproduce every recorded validation prediction. An encoder parameter probe differs from its pretrained value, confirming encoder fine-tuning. The pinned pretrained checkpoint and original Phase 2 models remain unchanged. No test data was loaded or scored in this step. These validation scores were used for selection and are not final test performance.
 
 The selected model/tokenizer are local under models/phase3_transformer/best and remain ignored by Git. Training history and selection are in reports/phase3_validation.json; checkpoint hashes and verification scope are in reports/phase3_training_verification.json. Next: evaluate the frozen checkpoint on the same 100 test questions alongside the revised LR/MLP baselines, then categorize errors, prepare the Phase 3 report and arrange a trained-weight link.
+
+### Phase 3 fixed-test comparison (9 December 2026)
+
+The validation-selected BERT-Mini checkpoint was scored on the same 100 question IDs, order and subject labels as the revised Phase 2 baselines. Its test accuracy is 80% (80 correct) and macro-F1 is 0.7551, versus LR 77% / 0.7148 and MLP 78% / 0.7293. No fitting, checkpoint selection or tuning occurred during scoring. BERT-Mini has the highest scores on this set, but a two/three-question advantage on 100 curated examples with one seed does not establish robust statistical superiority. The stated 85% accuracy and 0.80 macro-F1 targets remain unmet. Validation accuracy 85.51% was a model-selection result, not its test accuracy.
+
+| Model | Test accuracy | Test macro-F1 |
+|---|---:|---:|
+| Logistic regression | 77.00% | 0.7148 |
+| MLP | 78.00% | 0.7293 |
+| BERT-Mini | 80.00% | 0.7551 |
+
+```powershell
+.\.venv-phase3\Scripts\python.exe src\evaluate_baselines.py --transformer
+```
+
+This reloads and verifies the selected transformer artifacts and validation predictions, checks the fixed test IDs/fingerprint, recomputes archived baseline metrics from their predictions and scores the transformer without training. All model artifacts and the baseline report remain unchanged. Reports are saved in reports/phase3_test_comparison.json, including per-class metrics, confusion matrices, prediction/error IDs, target checks and token-truncation counts. The evaluation script keeps its Phase 2 options; --transformer requires the Phase 3 environment.
+
+Next: categorize mistakes with representative source-linked examples, prepare the 2-4 page Phase 3 report, host/link trained weights and complete submission. No further tuning will use this test set.

@@ -248,3 +248,16 @@ Selected-checkpoint validation results by subject:
 | Earth and Space Science | 0.867 | 0.743 | 0.800 | 35 |
 
 These results use the same mixed human/AI labels and frozen data as the revised baselines. Pretrained representations differ from TF-IDF, and input questions are truncated to 128 tokens when needed. A single seed and the small curated validation/test datasets limit conclusions. Reload verification is not a full repeated transformer-training reproduction. Final three-model test comparison, error analysis, model-weight hosting and the Phase 3 PDF are pending.
+
+
+## Phase 3 frozen test scoring
+
+The validation-selected BERT-Mini checkpoint was scored on the same 100 question IDs, order and subject labels as the revised Phase 2 baselines. Its test accuracy is 80% (80 correct) and macro-F1 is 0.7551, versus LR 77% / 0.7148 and MLP 78% / 0.7293. No fitting, checkpoint selection or tuning occurred during scoring. BERT-Mini has the highest scores on this set, but a two/three-question advantage on 100 curated examples with one seed does not establish robust statistical superiority. The stated 85% accuracy and 0.80 macro-F1 targets remain unmet. Validation accuracy 85.51% was a model-selection result, not its test accuracy.
+
+| Model | Test accuracy | Test macro-F1 |
+|---|---:|---:|
+| Logistic regression | 77.00% | 0.7148 |
+| MLP | 78.00% | 0.7293 |
+| BERT-Mini | 80.00% | 0.7551 |
+
+The inference-only evaluation verified all frozen checkpoint-file hashes before and after scoring, reproduced the validation predictions/metrics, matched all 100 test IDs and true labels to the archived revised baselines, and checked normalized question separation from training/validation. Baseline scores were recomputed from archived predictions. No checkpoint/optimizer updates occurred. Original and revised Phase 2 reports remain separate and unchanged.

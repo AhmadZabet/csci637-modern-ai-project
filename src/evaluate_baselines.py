@@ -185,12 +185,106 @@ def evaluate_revision(artifact_root=None):
     print('No fitting or tuning occurred. Original test results/models preserved.')
 
 
+def evaluate_transformer():
+    """Compare the frozen transformer and archived revised baseline predictions."""
+    from transformers import BertForSequenceClassification, BertTokenizer
+    from torch.utils.data import DataLoader
+    from train_transformer import data_and_config, seed_run, tensor_data, predict
+
+    config,frozen = data_and_config()
+    selection = read(ROOT/'reports/phase3_validation.json')
+    verification = read(ROOT/'reports/phase3_training_verification.json')
+    original = read(ROOT/'data/annotations/phase2_experiment.json')
+    baseline = read(ROOT/'reports/phase2_revision_test.json')
+    chosen = config['selected_checkpoint']
+    if selection['data_sha256'] != config['data']['sha256'] or baseline['data_fingerprint'] != selection['data_sha256']:
+        raise ValueError('Transformer and baselines used different frozen inputs')
+    if (chosen['learning_rate'],chosen['epoch']) != (selection['selected']['learning_rate'],selection['selected']['epoch']):
+        raise ValueError('Transformer selection changed')
+    checkpoint = ROOT/chosen['path']
+    for filename,expected_hash in verification['checkpoint_file_sha256'].items():
+        if hashlib.sha256((checkpoint/filename).read_bytes()).hexdigest() != expected_hash:
+            raise ValueError(f'Frozen transformer artifact changed: {filename}')
+    if chosen['model_sha256'] != verification['checkpoint_file_sha256']['model.safetensors']:
+        raise ValueError('Transformer model hash differs from frozen selection')
+    seed_run(config)
+    model = BertForSequenceClassification.from_pretrained(checkpoint,local_files_only=True)
+    tokenizer = BertTokenizer.from_pretrained(checkpoint,local_files_only=True)
+    if model.config.id2label != dict(enumerate(config['classes'])):
+        raise ValueError('Transformer class mapping changed')
+    val_loader = DataLoader(tensor_data(tokenizer,frozen['validation'],config),batch_size=16,shuffle=False)
+    val_pred = [config['classes'][i] for i in predict(model,val_loader)]
+    if val_pred != [r['predicted_subject'] for r in selection['selected']['predictions']]:
+        raise ValueError('Saved transformer no longer reproduces validation predictions')
+    if metrics([r['subject'] for r in frozen['validation']],val_pred,config['classes']) != selection['selected']['validation']:
+        raise ValueError('Transformer validation metrics changed')
+    test_fingerprint = config['data']['test_model_fields_sha256']
+    if baseline['test_model_fields_sha256'] != test_fingerprint or original['splits']['test']['model_fields_sha256'] != test_fingerprint:
+        raise ValueError('Different test inputs in model comparison')
+    # No test questions are loaded until the checkpoint/selection checks pass.
+    test = load_split(original,'test')
+    if [r['id'] for r in baseline['predictions']] != [r['id'] for r in test]:
+        raise ValueError('Baseline and transformer test IDs/order differ')
+    truth = [r['subject'] for r in test]
+    if [r['true_subject'] for r in baseline['predictions']] != truth:
+        raise ValueError('Baseline and transformer test labels differ')
+    sets = [{key(r['question']) for r in rows} for rows in [frozen['train'],frozen['validation'],test]]
+    if any(sets[i]&sets[j] for i,j in [(0,1),(0,2),(1,2)]):
+        raise ValueError('Question overlap among frozen splits')
+    for name in ['classical','neural']:
+        recomputed = metrics(truth,[r[name] for r in baseline['predictions']],config['classes'])
+        if recomputed != baseline['results'][name]:
+            raise ValueError('Archived baseline metrics/predictions are inconsistent')
+    test_loader = DataLoader(tensor_data(tokenizer,test,config),batch_size=16,shuffle=False)
+    predictions = [config['classes'][i] for i in predict(model,test_loader)]
+    lengths = [len(tokenizer.encode(r['question'],add_special_tokens=True,truncation=False)) for r in test]
+    results = {name:baseline['results'][name] for name in ['classical','neural','majority_reference']}
+    results['transformer'] = metrics(truth,predictions,config['classes'])
+    records = [{'id':r['id'],'question':r['question'],'true_subject':r['subject'],
+                'classical':baseline['predictions'][i]['classical'],'neural':baseline['predictions'][i]['neural'],
+                'transformer':predictions[i],'token_count_before_truncation':lengths[i],
+                'truncated':lengths[i]>config['training']['max_length']} for i,r in enumerate(test)]
+    report = {'stage':'fixed_test_comparison_no_further_tuning','evaluation_date':'2026-12-09',
+        'task':config['task'],'sizes':config['data']['sizes'],'data_sha256':selection['data_sha256'],
+        'test_model_fields_sha256':test_fingerprint,'base_model':config['base_model'],
+        'selected_transformer':{'learning_rate':chosen['learning_rate'],'epoch':chosen['epoch'],'model_sha256':chosen['model_sha256']},
+        'checkpoint_file_sha256':verification['checkpoint_file_sha256'],
+        'baseline_report_sha256':hashlib.sha256((ROOT/'reports/phase2_revision_test.json').read_bytes()).hexdigest(),
+        'baseline_source':'Archived revised-baseline predictions, verified against identical test IDs/labels and recomputed metrics.',
+        'results':results,'predictions':records,
+        'error_ids':{name:[r['id'] for r in records if r[name]!=r['true_subject']] for name in ['classical','neural','transformer']},
+        'truncation':{'max_tokens':config['training']['max_length'],'test_questions_truncated':sum(r['truncated'] for r in records)},
+        'acceptance_targets':{name:{'accuracy_at_least_0.85':scores['accuracy']>=.85,'macro_f1_at_least_0.80':scores['macro_f1']>=.80}
+                              for name,scores in results.items() if name!='majority_reference'},
+        'limitations':['The original curated test set had already been observed in Phase 2; this is a fixed-set follow-up comparison.',
+            'One seed and only 100 test questions do not establish robust statistical superiority.',
+            'Frozen training/validation labels include same-model AI self-review and recorded human confirmations.',
+            'All classifiers use question text only, but TF-IDF and pretrained BERT representations differ; BERT truncates at 128 tokens.',
+            'No answer-generation, retrieval, learning-outcome evaluation or further test-guided tuning.']}
+    for filename,expected_hash in verification['checkpoint_file_sha256'].items():
+        if hashlib.sha256((checkpoint/filename).read_bytes()).hexdigest() != expected_hash:
+            raise ValueError('Inference changed a frozen model artifact')
+    output = ROOT/'reports/phase3_test_comparison.json'
+    if output.exists() and read(output) != report:
+        raise ValueError('Do not replace a different recorded Phase 3 test result')
+    save(output,report)
+    for name in ['classical','neural','transformer','majority_reference']:
+        score=results[name]
+        print(f'{name}: test accuracy={score["accuracy"]:.4f}; macro-F1={score["macro_f1"]:.4f}')
+    print('No fitting or tuning occurred. Saved',output)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--revision',action='store_true',help='Evaluate the frozen post-feedback models separately')
     parser.add_argument('--artifact-dir',help='Read regenerated revised artifacts from a separate output directory')
+    parser.add_argument('--transformer',action='store_true',help='Compare the frozen Phase 3 checkpoint with revised baselines')
     args = parser.parse_args()
-    if args.revision:
+    if args.transformer:
+        if args.revision or args.artifact_dir:
+            parser.error('--transformer cannot be combined with baseline revision/output options')
+        evaluate_transformer()
+    elif args.revision:
         evaluate_revision((ROOT/args.artifact_dir).resolve() if args.artifact_dir else None)
     else:
         if args.artifact_dir:

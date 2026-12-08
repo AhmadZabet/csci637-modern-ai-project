@@ -91,3 +91,8 @@ Phase 3 reuses exactly the revised frozen 1,014 training / 207 validation inputs
 BERT-Mini full fine-tuning completed on the fixed 1,014 training questions. Both declared learning rates ran for six epochs each. The selected checkpoint uses learning rate 5e-05 and epoch 6, with validation accuracy 85.51% and macro-F1 0.8162 on 207 questions. Selection used macro-F1, then accuracy, then the declared iteration order. The saved tokenizer/model reproduce every recorded validation prediction. An encoder parameter probe differs from its pretrained value, confirming encoder fine-tuning. The pinned pretrained checkpoint and original Phase 2 models remain unchanged. No test data was loaded or scored in this step. These validation scores were used for selection and are not final test performance.
 
 Checks covered all 12 declared epoch/learning-rate combinations, finite weighted training losses, selection-rule agreement, saved-model/tokenizer reload, recomputed validation metrics, class-weight formula, encoder changes, and unchanged original model/checkpoint hashes. No full repeat training run or Phase 3 test evaluation occurred. Checkpoint-file SHA-256 values are recorded for the next evaluation step.
+
+
+## Phase 3 test-comparison checks
+
+Checkpoint hashes, saved validation predictions, frozen input fingerprints, cross-split normalized question separation, all 100 baseline/test IDs and labels, archived baseline metric recomputation, confusion-matrix totals and error counts passed. Transformer test scores are 80% accuracy / 0.7551 macro-F1. The evaluator performed inference only. It reused the declared 128-token cap and recorded truncation flags for later error analysis.

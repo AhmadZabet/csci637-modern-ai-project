@@ -54,3 +54,6 @@ Codex also prepared src/train_transformer.py, installed the separate Phase 3 env
 
 
 On 9 December 2026, Codex ran the predefined two-learning-rate/six-epoch BERT-Mini fine-tuning search, selected the checkpoint using validation metrics only, verified saved predictions and actual encoder-weight changes, and documented the run. No Phase 3 test scoring, independent label audit, hosted weight upload or student review of this new code is asserted. Full training was not repeated solely to claim reproducibility; checkpoint reload verification is recorded with its narrower scope.
+
+
+On 9 December 2026, Codex extended the existing evaluator with --transformer, verified frozen artifacts and matched test inputs, ran inference on the unchanged 100 test questions, checked the comparison accounting and documented observed scores. It did not retrain or tune after test scoring. No error-category judgments, independent statistical superiority, student code-review completion or hosted-weight delivery are asserted at this step.
