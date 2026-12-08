@@ -1,0 +1,1112 @@
+{
+  "stage": "post_feedback_test_comparison_previously_observed_test",
+  "evaluation_date": "2026-12-08",
+  "data_fingerprint": "44763685f4c2570ee863cd8c086aef52f05cfd1d10815c0e3eeabe424e5cf835",
+  "test_model_fields_sha256": "a693a5c19c4b2de4dbadd29f38aa0fe5f0af454b72a0420d22ddbb0ad51b411b",
+  "model_sha256": {
+    "classical": "b3b8767e2e6281dd677fa39c6e1c4084f695fa4a7885bbd579dd23a79c1e2ef3",
+    "neural": "9f914f0d566f5734c1db2852b8a63a9c641dacc855531b9fec118c0929452959"
+  },
+  "selected_parameters": {
+    "classical": {
+      "C": 10.0
+    },
+    "neural": {
+      "hidden_units": 32,
+      "alpha": 0.1
+    }
+  },
+  "sizes": {
+    "train": 1014,
+    "validation": 207
+  },
+  "test_size": 100,
+  "label_provenance": {
+    "train": {
+      "human_confirmed": 653,
+      "ai_reviewed": 361
+    },
+    "validation": {
+      "human_confirmed": 39,
+      "ai_reviewed": 168
+    }
+  },
+  "results": {
+    "classical": {
+      "accuracy": 0.77,
+      "macro_f1": 0.7148306892971528,
+      "per_class": {
+        "Biology": {
+          "precision": 0.7818181818181819,
+          "recall": 0.9772727272727273,
+          "f1-score": 0.8686868686868687,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.8461538461538461,
+          "recall": 0.5789473684210527,
+          "f1-score": 0.6875,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.6818181818181818,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.7317073170731707,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.5714285714285714,
+          "support": 18.0
+        },
+        "accuracy": 0.77,
+        "macro avg": {
+          "precision": 0.7774475524475524,
+          "recall": 0.6975345560871877,
+          "f1-score": 0.7148306892971528,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7783146853146853,
+          "recall": 0.77,
+          "f1-score": 0.7547287553232676,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          0,
+          0,
+          1
+        ],
+        [
+          5,
+          11,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          15,
+          1
+        ],
+        [
+          6,
+          0,
+          4,
+          8
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    },
+    "neural": {
+      "accuracy": 0.78,
+      "macro_f1": 0.7293470418470418,
+      "per_class": {
+        "Biology": {
+          "precision": 0.7818181818181819,
+          "recall": 0.9772727272727273,
+          "f1-score": 0.8686868686868687,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.8571428571428571,
+          "recall": 0.631578947368421,
+          "f1-score": 0.7272727272727273,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.7142857142857143,
+          "recall": 0.7894736842105263,
+          "f1-score": 0.75,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.8,
+          "recall": 0.4444444444444444,
+          "f1-score": 0.5714285714285714,
+          "support": 18.0
+        },
+        "accuracy": 0.78,
+        "macro avg": {
+          "precision": 0.7883116883116883,
+          "recall": 0.7106924508240298,
+          "f1-score": 0.7293470418470418,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.7865714285714286,
+          "recall": 0.78,
+          "f1-score": 0.7657611832611831,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          0,
+          0,
+          1
+        ],
+        [
+          4,
+          12,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          15,
+          1
+        ],
+        [
+          7,
+          0,
+          3,
+          8
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    },
+    "majority_reference": {
+      "accuracy": 0.44,
+      "macro_f1": 0.1527777777777778,
+      "per_class": {
+        "Biology": {
+          "precision": 0.44,
+          "recall": 1.0,
+          "f1-score": 0.6111111111111112,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 18.0
+        },
+        "accuracy": 0.44,
+        "macro avg": {
+          "precision": 0.11,
+          "recall": 0.25,
+          "f1-score": 0.1527777777777778,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.1936,
+          "recall": 0.44,
+          "f1-score": 0.26888888888888896,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    }
+  },
+  "predictions": [
+    {
+      "id": "sciq_test_00566_adapted_v2",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00234",
+      "true_subject": "Physics",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00309",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00171",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00337",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00521",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00096",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00782_adapted_v2",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00077",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00164_adapted_v2",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00785",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00833",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00175",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00036_adapted_v2",
+      "true_subject": "Chemistry",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00259",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00899_adapted_v2",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00548",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00210",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00798",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00584",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00297",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00268",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00510",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00448",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00920",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00968",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00421",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00093",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00211",
+      "true_subject": "Chemistry",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00089",
+      "true_subject": "Biology",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00599_adapted_v2",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00321",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00324",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00888",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00131",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00452",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00916",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00447",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00353_adapted_v2",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00115",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00169",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00258",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00319",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00373",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00707",
+      "true_subject": "Physics",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00370",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00264",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00873",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00144",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00863_adapted_v2",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00019",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00505",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00638",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00585",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00148",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00811",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00417_adapted_v2",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00110_adapted_v2",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00076",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00128_adapted_v2",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00611",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00228",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00865",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00773",
+      "true_subject": "Physics",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00153",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    },
+    {
+      "id": "sciq_test_00214",
+      "true_subject": "Chemistry",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00680",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00220",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00242",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00489",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00186",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00105",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00177_adapted_v2",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00332",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00744",
+      "true_subject": "Chemistry",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00021",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00960",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00308",
+      "true_subject": "Earth and Space Science",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00862",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00506",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00235",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00736",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00403",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00465_adapted_v2",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00245",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00770",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00239",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00698_adapted_v2",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00603",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00723",
+      "true_subject": "Physics",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00714",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00272",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00450",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00860",
+      "true_subject": "Chemistry",
+      "classical": "Chemistry",
+      "neural": "Chemistry"
+    },
+    {
+      "id": "sciq_test_00139",
+      "true_subject": "Biology",
+      "classical": "Biology",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00414_adapted_v2",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00189_adapted_v2",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00218",
+      "true_subject": "Earth and Space Science",
+      "classical": "Physics",
+      "neural": "Biology"
+    },
+    {
+      "id": "sciq_test_00805",
+      "true_subject": "Physics",
+      "classical": "Physics",
+      "neural": "Physics"
+    },
+    {
+      "id": "sciq_test_00746",
+      "true_subject": "Earth and Space Science",
+      "classical": "Earth and Space Science",
+      "neural": "Earth and Space Science"
+    }
+  ],
+  "original_test_results": {
+    "classical": {
+      "accuracy": 0.53,
+      "macro_f1": 0.41038165266106436,
+      "per_class": {
+        "Biology": {
+          "precision": 0.5735294117647058,
+          "recall": 0.8863636363636364,
+          "f1-score": 0.6964285714285714,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.2727272727272727,
+          "recall": 0.15789473684210525,
+          "f1-score": 0.2,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.4666666666666667,
+          "recall": 0.3684210526315789,
+          "f1-score": 0.4117647058823529,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.6666666666666666,
+          "recall": 0.2222222222222222,
+          "f1-score": 0.3333333333333333,
+          "support": 18.0
+        },
+        "accuracy": 0.53,
+        "macro avg": {
+          "precision": 0.49489750445632796,
+          "recall": 0.40872541201488566,
+          "f1-score": 0.41038165266106436,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.5128377896613191,
+          "recall": 0.53,
+          "f1-score": 0.4826638655462185,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          39,
+          4,
+          0,
+          1
+        ],
+        [
+          11,
+          3,
+          4,
+          1
+        ],
+        [
+          10,
+          2,
+          7,
+          0
+        ],
+        [
+          8,
+          2,
+          4,
+          4
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    },
+    "neural": {
+      "accuracy": 0.53,
+      "macro_f1": 0.3561400103519669,
+      "per_class": {
+        "Biology": {
+          "precision": 0.5238095238095238,
+          "recall": 1.0,
+          "f1-score": 0.6875,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.75,
+          "recall": 0.15789473684210525,
+          "f1-score": 0.2608695652173913,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.4444444444444444,
+          "recall": 0.21052631578947367,
+          "f1-score": 0.2857142857142857,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.6666666666666666,
+          "recall": 0.1111111111111111,
+          "f1-score": 0.19047619047619047,
+          "support": 18.0
+        },
+        "accuracy": 0.53,
+        "macro avg": {
+          "precision": 0.5962301587301587,
+          "recall": 0.36988304093567254,
+          "f1-score": 0.3561400103519669,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.5774206349206349,
+          "recall": 0.53,
+          "f1-score": 0.440636645962733,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          3,
+          1,
+          1
+        ],
+        [
+          15,
+          0,
+          4,
+          0
+        ],
+        [
+          11,
+          1,
+          4,
+          2
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    },
+    "majority_reference": {
+      "accuracy": 0.44,
+      "macro_f1": 0.1527777777777778,
+      "per_class": {
+        "Biology": {
+          "precision": 0.44,
+          "recall": 1.0,
+          "f1-score": 0.6111111111111112,
+          "support": 44.0
+        },
+        "Chemistry": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 19.0
+        },
+        "Physics": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 19.0
+        },
+        "Earth and Space Science": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 18.0
+        },
+        "accuracy": 0.44,
+        "macro avg": {
+          "precision": 0.11,
+          "recall": 0.25,
+          "f1-score": 0.1527777777777778,
+          "support": 100.0
+        },
+        "weighted avg": {
+          "precision": 0.1936,
+          "recall": 0.44,
+          "f1-score": 0.26888888888888896,
+          "support": 100.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          44,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          19,
+          0,
+          0,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          0
+        ]
+      ],
+      "class_order": [
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Earth and Space Science"
+      ],
+      "confusion_matrix_axes": "rows=true subject, columns=predicted subject"
+    }
+  },
+  "limitations": [
+    "Test scores were observed before this feedback-driven revision; this is not a pristine first test.",
+    "Same-model AI self-review is not independent label validation. AI labeling errors can affect both training and validation.",
+    "Data expansion and weighting both changed; improvements cannot be causally attributed to either alone.",
+    "No test-driven retuning, no answer-generation or retrieval evaluation."
+  ],
+  "acceptance_targets": {
+    "classical": {
+      "accuracy_at_least_0.85": false,
+      "macro_f1_at_least_0.80": false
+    },
+    "neural": {
+      "accuracy_at_least_0.85": false,
+      "macro_f1_at_least_0.80": false
+    }
+  }
+}

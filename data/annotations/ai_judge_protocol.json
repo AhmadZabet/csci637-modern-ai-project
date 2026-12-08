@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "annotator_and_judge": "OpenAI Codex assistant in this conversation",
+  "execution": "Direct AI review in chat; no separately deployed model, external API, or automated LLM service was used.",
+  "passes": [
+    {
+      "name": "question_first_proposal",
+      "input": "Question text",
+      "instruction": "Assign the main knowledge domain: Biology; Chemistry; Physics; Earth and Space Science. Do not use model predictions or test performance."
+    },
+    {
+      "name": "source_context_self_review",
+      "input": "Question, recorded answer and source excerpt; full selected ambiguous passages",
+      "instruction": "Check the proposed domain against available context. Accept, revise with a reason, or exclude for unclear scope, missing context, contradictions or unusable wording. Do not silently rewrite source questions/answers. A usable subject does not certify every scientific statement."
+    }
+  ],
+  "rubric": {
+    "Biology": "Organisms, cells, physiology, genetics, evolution and ecology.",
+    "Chemistry": "Composition, bonding, molecular structure, reactions and material properties.",
+    "Physics": "Forces, motion, energy, waves, fields and physical instruments.",
+    "Earth and Space Science": "Geology, atmosphere, oceans, natural resources and astronomy."
+  },
+  "interdisciplinary_rule": "Use the main knowledge needed to answer; available source context can disambiguate. Record uncertainty/quality notes. Scope disagreements need not have a unique objective resolution.",
+  "human_review": "Retain actual earlier approvals; do not set new AI decisions to student-approved. No more bulk manual batches requested.",
+  "limitations": [
+    "Same AI performs proposal and judgment; the review is not independent or blinded.",
+    "No calibrated confidence, expert ground truth or new formal manual accuracy audit.",
+    "Stored decisions reproduce the dataset; exact future AI generations are not guaranteed."
+  ],
+  "ledger": "data/annotations/ai_judge_decisions.json",
+  "decision_counts": {
+    "accept": 520,
+    "revise": 9,
+    "exclude": 41
+  }
+}

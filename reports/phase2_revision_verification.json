@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-08",
+  "dataset_sizes": {
+    "train": 1014,
+    "validation": 207
+  },
+  "label_provenance": {
+    "train": {
+      "human_confirmed": 653,
+      "ai_reviewed": 361
+    },
+    "validation": {
+      "human_confirmed": 39,
+      "ai_reviewed": 168
+    }
+  },
+  "ai_decision_counts": {
+    "accept": 520,
+    "revise": 9,
+    "exclude": 41
+  },
+  "all_expansion_exclusions": 74,
+  "unresolved_label_decisions": 0,
+  "checks": {
+    "pending_ai_draft_blocks_training": true,
+    "changed_ai_source_hash_rejected": true,
+    "same_training_weight_vector_for_both_models": true,
+    "separate_folder_searches_reproduced": true,
+    "public_output_directory_commands_reproduced": true,
+    "validation_and_test_predictions_reproduced": true,
+    "original_model_hashes_unchanged": true,
+    "confusion_matrix_accounting_passed": true
+  },
+  "limits": "Same installed environment, not a fresh dependency installation. AI self-review is not independent scientific validation; no new formal human audit."
+}

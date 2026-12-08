@@ -1,5 +1,8 @@
 # SciQ dataset datasheet
 
+**Latest status, 8 December 2026:** The 8 December correction now uses 1,014 training and 207 validation questions, with 100 unchanged test questions. Training provenance: 653 recorded human-confirmed labels and 361 AI-reviewed labels. Validation provenance: 39 human-confirmed and 168 AI-reviewed. Both revised models receive the same training-only balanced sample weights. Revised test results are LR 77% accuracy / 0.7148 macro-F1 and MLP 78% / 0.7293, compared with original 53% / 0.4104 and 53% / 0.3561. Targets remain unmet. The prior test was already observed, so these are post-feedback results. Historical sections below preserve previous stages; their pending-review statements are superseded by this update.
+
+
 Ahmad Zabet | CSCI637 | Updated 17 November 2026
 
 ## Purpose and source
@@ -49,3 +52,21 @@ Raw and processed full-data folders are ignored by Git and recreated from the so
 Maintainer Ahmad Zabet should record corrections by source ID, reviewer and date. Preserve the original phase-1 tag, freeze an audited evaluation version before model comparison, and document future changes. Deadline and late status require instructor confirmation.
 
 Ahmad completed primary-subject review of all 186 training and 39 validation subset labels in chat batches by 24 November 2026. The original AI authorship, individual review dates and interdisciplinary decisions are retained in data/annotations/classification_labels.json. Approval covers the displayed question and answer context for subject labeling, not independent validation of every source answer or full passage. The full cleaned SciQ splits remain only partly labeled; broader annotation and class coverage are needed for reliable model comparisons.
+
+
+## Completed AI-review expansion and fair comparison (8 December 2026)
+
+The 8 December correction now uses 1,014 training and 207 validation questions, with 100 unchanged test questions. Training provenance: 653 recorded human-confirmed labels and 361 AI-reviewed labels. Validation provenance: 39 human-confirmed and 168 AI-reviewed. Both revised models receive the same training-only balanced sample weights. Revised test results are LR 77% accuracy / 0.7148 macro-F1 and MLP 78% / 0.7293, compared with original 53% / 0.4104 and 53% / 0.3561. Targets remain unmet. The prior test was already observed, so these are post-feedback results.
+
+AI review was performed directly by Codex in this chat: question-first proposals followed by source-context self-review, not a separate independent model/API. The ledger contains 570 judgments (520 accepts, nine revised subjects, 41 exclusions); 74 expansion exclusions include 33 earlier student-approved exclusions. Existing approvals are preserved; new AI decisions are not attributed to Ahmad. No new formal manual accuracy audit was performed or 200-item-compliance claim inferred. Stored labels and judgments are reproducible editorial inputs, not expert ground truth. Ahmad reported the classroom allowance for AI judging; no written policy was independently retrieved.
+
+| Model | Validation accuracy | Validation macro-F1 | Revised test accuracy | Revised test macro-F1 |
+|---|---:|---:|---:|---:|
+| Logistic regression | 73.91% | 0.6789 | 77.00% | 0.7148 |
+| MLP | 73.43% | 0.6752 | 78.00% | 0.7293 |
+
+The same inverse-frequency sample-weight vector was passed to both estimators; LR class_weight=None prevents double weighting. Grids were declared before revised fitting, and selection used validation macro-F1. No refit or test-driven changes followed selection. Original model hashes and results remain intact.
+
+The revised frozen train/validation arrays are in data/annotations/phase2_revision_frozen_data.json. Full class counts and provenance are in reports/phase2_revision_validation.json. Per-class scores, confusion matrices and every prediction are in reports/phase2_revision_test.json. The AI ledger and protocol are separate annotation records.
+
+Separate-folder and public-output-directory reproduction checks passed, including unchanged original model hashes, AI-draft rejection and source-hash mismatch rejection. The locked environment was reused; no fresh dependency installation or expert label audit was performed. See reports/phase2_revision_verification.json and README.md for commands. The latest separate and cumulative PDFs reflect this revision. Ahmad code explanation and correction commit/upload remain pending before Phase 3.

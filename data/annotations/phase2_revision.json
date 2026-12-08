@@ -1,0 +1,91 @@
+{
+  "revision_id": "phase2-feedback-20261208",
+  "created_date": "2026-12-08",
+  "status": "ai_review_expansion_and_equally_weighted_comparison_completed",
+  "original_experiment": "data/annotations/phase2_experiment.json",
+  "label_inputs": [
+    "data/annotations/classification_labels.json",
+    "data/annotations/classification_expansion.json"
+  ],
+  "targets": {
+    "train": 1000,
+    "validation": 200
+  },
+  "random_seed": 637,
+  "selection_seed": 6371208,
+  "sampling": "Random within each original cleaned source split, excluding already labeled IDs. No selection from model predictions or test errors. Replacement reserve: 70 train and 25 validation candidates sampled from remaining sorted IDs with the same per-split seeds; used to cover exclusions. No model/test-error selection.",
+  "test_policy": "Keep original 100 test IDs unchanged. Previous scores have already been observed; any revised test comparison is a post-feedback follow-up, not a pristine first test. No further test-guided tuning.",
+  "weighting": {
+    "method": "balanced sample weights",
+    "formula": "n_train / (n_classes * class_count_train)",
+    "apply_to": "Same sample-weight vector passed to both estimators; LogisticRegression class_weight=None to avoid double weighting.",
+    "validation_and_test": "Unweighted scoring; no weights computed from validation/test labels."
+  },
+  "tfidf": {
+    "lowercase": true,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 1,
+    "max_features": 5000,
+    "sublinear_tf": true
+  },
+  "classical_grid": {
+    "C": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0
+    ]
+  },
+  "neural_grid": {
+    "hidden_units": [
+      16,
+      32
+    ],
+    "alpha": [
+      1.0,
+      0.1,
+      0.01
+    ]
+  },
+  "selection": "Validation macro-F1, then accuracy, then recorded grid order; grids declared before revision fitting.",
+  "training_gate": "At least 1000 train and 200 validation items, with at least 50 train and 20 validation per class; accept human confirmations or source-linked AI-reviewed labels. Reject drafts, unresolved decisions and source-hash mismatches.",
+  "phase3": "Use the same frozen revised train/validation inputs and unchanged original 100 test IDs for transformer and revised baselines. Labels mix recorded human confirmations with AI self-reviewed judgments; preserve original baselines separately.",
+  "original_submission": {
+    "commit": "fe5076afceee8b25488538ffe8d3a226c485ae57",
+    "tag": "phase-2",
+    "tag_object": "a173863a7dc81cd86ccf120ac6a1817dc0c7f8ef",
+    "tag_time_beirut": "2026-11-25T01:39:29+02:00",
+    "remote_tag_verified": "2026-12-08"
+  },
+  "label_review_policy": {
+    "accept_ai_reviewed": true,
+    "judge_records": "data/annotations/ai_judge_decisions.json",
+    "instruction_source": "Ahmad reported classroom permission for AI-as-judge and at most 200 manual questions; no written instructor policy was independently retrieved.",
+    "method": "Codex question-first proposals followed by source-context self-review in the same chat, with 300-character context excerpts and selected full-passage checks.",
+    "limitations": "Same AI for proposal and judgment; not an independent model, not blinded external adjudication, no calibrated confidence or expert ground truth.",
+    "human_status": "Preserve all historical chat approvals. No new personal approvals inferred and no more bulk manual batches requested.",
+    "eligibility": "Human-confirmed source labels, or AI-reviewed accept/revise decisions linked by ID, label and matching source-record SHA-256. Drafts and exclusions cannot enter training.",
+    "manual_audit": "No new formal manual accuracy audit performed. Historical chat approvals are preserved, not reclassified to claim compliance with a 200-item formal audit."
+  },
+  "retained_counts": {
+    "train": 1014,
+    "validation": 207
+  },
+  "selected_parameters": {
+    "classical": {
+      "C": 10.0
+    },
+    "neural": {
+      "hidden_units": 32,
+      "alpha": 0.1
+    }
+  },
+  "selection_status": "Frozen after expanded validation selection, before revised test scoring; no further baseline tuning.",
+  "revised_test_report": "reports/phase2_revision_test.json",
+  "next_required_step": "Ahmad code-explanation review and correction commit/upload; no further label-approval batches."
+}

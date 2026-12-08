@@ -2,97 +2,60 @@
 
 Ahmad Zabet | CSCI637 | Dr. Maysaa Khalil | Fall 2026
 
-## Current correction status
+## Current status: revised Phase 2, 8 December 2026
 
-This repository prepares SciQ for an evidence-grounded science study assistant and four-class subject classification. Corrections to the 10 November Phase 1 feedback are dated 17 November. Phase 2 data checks and classical-baseline validation are complete; both baselines have fixed-test results and the cumulative PDF includes Phase 2. Phase 2 commits, upload and release tagging remain pending. Personal review of the 100 main questions and 16 adaptations is complete. Classification-label review is complete for the starter subsets. Deadline confirmation remains open. All 24 challenge cases have student approval.
+The 8 December correction now uses 1,014 training and 207 validation questions, with 100 unchanged test questions. Training provenance: 653 recorded human-confirmed labels and 361 AI-reviewed labels. Validation provenance: 39 human-confirmed and 168 AI-reviewed. Both revised models receive the same training-only balanced sample weights. Revised test results are LR 77% accuracy / 0.7148 macro-F1 and MLP 78% / 0.7293, compared with original 53% / 0.4104 and 53% / 0.3561. Targets remain unmet. The prior test was already observed, so these are post-feedback results.
 
-## Deliverables
+AI review was performed directly by Codex in this chat: question-first proposals followed by source-context self-review, not a separate independent model/API. The ledger contains 570 judgments (520 accepts, nine revised subjects, 41 exclusions); 74 expansion exclusions include 33 earlier student-approved exclusions. Existing approvals are preserved; new AI decisions are not attributed to Ahmad. No new formal manual accuracy audit was performed or 200-item-compliance claim inferred. Stored labels and judgments are reproducible editorial inputs, not expert ground truth. Ahmad reported the classroom allowance for AI judging; no written policy was independently retrieved.
+
+Phase 3 training has not started. Remaining: Ahmad's code-explanation review and commit/upload of these corrections. No more bulk manual label-approval batches are required by this workflow.
+
+## Reports and records
 
 | File | Purpose |
 |---|---|
-| [Project report](reports/project-report.pdf) | Cumulative report: Phase 1 (pages 1-3) and Phase 2 (pages 4-6) |
-| [Methodology](reports/methodology.md) | Task, PEAS, subject rubric, fixed targets and correction ledger |
-| [Dataset datasheet](reports/dataset-datasheet.md) | Sources, license, preparation and biases |
-| [Evaluation](reports/evaluation.md) | Main evaluation, adaptations, challenge tracks and personal-review instructions |
-| [Data preparation](reports/data-preparation.md) | Cleaning, reproduction and current verification |
-| [AI disclosure](AI_USE.md) | Detailed assistance and review provenance |
+| [Phase 2 report](reports/phase2-report.pdf) | Three-page revised experiment, original comparison, provenance and limitations |
+| [Cumulative report](reports/project-report.pdf) | Phase 1 on pages 1-3; revised Phase 2 on pages 4-6 |
+| [Methodology](reports/methodology.md) | Protocol, targets, model searches and historical decisions |
+| [Dataset datasheet](reports/dataset-datasheet.md) | Source, license, sampling, label provenance and known biases |
+| [Evaluation](reports/evaluation.md) | Original evaluation, revised scores and confusion matrices |
+| [Data preparation](reports/data-preparation.md) | Reproduction instructions and verification scope |
+| [AI disclosure](AI_USE.md) | AI contribution and actual human-review status |
 
-## Run from the project root
+The existing four Markdown reports are retained. Historical sections describe earlier stages; the latest revision summaries supersede their pending-data or missing-tag statements. Original scores remain in reports/phase2_test_comparison.json; revised scores are separate in reports/phase2_revision_test.json.
+
+## Reproduce the corrected experiment
+
+From the repository root, using the locked environment:
 
 ```powershell
 python -m venv .venv
-$env:PYYAML_FORCE_LIBYAML = '0'
 .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 .\.venv\Scripts\python.exe src\prepare_data.py
 .\.venv\Scripts\python.exe src\prepare_evaluation.py
+.\.venv\Scripts\python.exe src\train_revised_baselines.py
+.\.venv\Scripts\python.exe src\train_revised_baselines.py --train --output-dir tmp/reproduce-phase2
+.\.venv\Scripts\python.exe src\evaluate_baselines.py --revision --artifact-dir tmp/reproduce-phase2
 ```
 
-Use `src\prepare_data.py --skip-download` when pinned raw files already exist. The preparation step also generates labeled classification subsets from data/annotations/classification_labels.json. Data files in data/processed are regenerated rather than committed. Both scripts use common.py. The source revision and hashes are in data/source_version.json.
+Use --skip-download with prepare_data.py if pinned raw data already exists. Use a new empty output folder for each regeneration; recorded results are never silently overwritten. Model files stay local and are ignored by Git. Their regeneration code is included. Training without --train only checks readiness. The standalone PDF documents the same sequence.
 
-## Current data
+The corrected dataset for Phase 3 is data/annotations/phase2_revision_frozen_data.json, containing train and validation arrays with source IDs, questions, subjects and label provenance. Only question is a predictor; subject is the target. data/processed/classification_train.json and classification_validation.json remain the ORIGINAL 186/39 starter subsets, not the expanded inputs. Both original and revised test protocols use data/evaluation/phase1_evaluation_v2.json with the same 100 IDs.
 
-Cleaned splits contain 11,577 training, 1,000 validation and 1,000 test records, with 12,148 unique supporting passages. The main evaluation has 100 test questions, with 44 Biology, 19 Chemistry, 19 Physics and 18 Earth and Space Science labels. The separate challenge set has 10 paraphrases, 8 no-evidence cases and 6 out-of-scope cases. These challenge prompts and expected behaviors were AI-drafted and approved by Ahmad in chat on 17 November 2026.
+## AI judging and data checks
 
-Only a documented subset of training and validation has subject labels. Use data/processed/classification_train.json and classification_validation.json for starter classification experiments with question text as input and subject as target. Their class counts are in data/annotations/classification_summary.json. The complete SciQ splits are not fully annotated. The subset label review is complete; broader sample coverage remains necessary. General Science is outside the current four-class classifier scope, but may be handled through retrieval later.
+data/annotations/ai_judge_protocol.json documents the rubric and limits. ai_judge_decisions.json stores proposals, final decisions, reasons, context excerpts and source hashes. classification_expansion.json stores the expanded annotations and exclusions. AI drafts, unresolved decisions and changed-source hashes block training. Human and AI provenance remain distinct. Grids and final settings are in phase2_revision.json.
 
-## Student evaluation review completed
+The source is still SciQ, with cleaned full splits of 11,577 / 1,000 / 1,000 and 12,148 passages. The full dataset is not fully subject-labeled. Supporting passages are for later evidence-grounded retrieval; they are excluded from classifier features. Both models fit the same training-only TF-IDF, and validation/test metrics are unweighted. No revised tuning followed test scoring.
 
-On 17 November 2026, Ahmad Zabet reviewed the 100 evaluation questions in chat batches, with their choices, proposed labels, answers and relevant supporting evidence. Original and revised content was shown for all 16 adapted items. He approved all 100 labels, answers and evidence, including all 16 adaptations. He explicitly retained Chemistry for item 14 and the existing wording of item 17. The item-level decisions are recorded in data/annotations/ahmad_evaluation_review.json. This records the student review of the displayed material; broader scientific validation of every full source passage was not performed.
+## Verification and submission
 
-All 186 training and 39 validation subset labels now have recorded student approval. All 24 challenge cases have recorded student approval.
+Separate-folder retraining and the public output-directory commands reproduced all candidate scores, selections, validation/test predictions and metrics in the same environment. AI draft rejection, source-hash rejection and original-model preservation checks passed. This was not an expert label audit or a fresh environment installation. Details are in reports/phase2_revision_verification.json.
 
-## Submission evidence
+The existing phase-2 tag was verified remotely on 8 December and points to fe5076afceee8b25488538ffe8d3a226c485ae57 (25 November submission). Existing phase-1 and phase-2 tags are unchanged. Correction commit/upload is still pending. Deadline and regular-commit requirements remain historical submission matters; no grade change is claimed.
 
-The existing annotated phase-1 tag points to commit 6b6a681272bd921292963c42b187d929dff24471 and is present on origin. Its recorded timestamp is 4 November 2026 at 04:31:05 Beirut time. Corrections preserve that tag. The exact course deadline and the instructor's late-status decision must be confirmed. Local correction files must still be committed and submitted for re-review. No grade increase is asserted.
+For historical reproduction, train_classical.py and train_neural.py retain their original 186/39 experiment behavior, and evaluate_baselines.py without --revision scores the original models. Corrected Phase 3 comparisons must use the revised frozen dataset and revised baselines.
 
 ## Source and limits
 
-SciQ by Johannes Welbl, Nelson F. Liu and Matt Gardner, Crowdsourcing Multiple Choice Science Questions (2017), distributed by AI2. [Dataset](https://huggingface.co/datasets/allenai/sciq). [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). The source and derived noncommercial data retain attribution. Evaluation curation, AI annotation, English-only coverage and recall-heavy questions limit the results. The passage collection includes evaluation evidence for open-book retrieval. Classical validation results are documented in reports/methodology.md; final test results are in reports/evaluation.md.
-
-Ahmad completed primary-subject review of all 186 training and 39 validation subset labels in chat batches by 24 November 2026. The original AI authorship, individual review dates and interdisciplinary decisions are retained in data/annotations/classification_labels.json. Approval covers the displayed question and answer context for subject labeling, not independent validation of every source answer or full passage. The full cleaned SciQ splits remain only partly labeled; broader annotation and class coverage are needed for reliable model comparisons.
-
-## Phase 2 progress
-
-The reviewed 186/39/100 classification splits passed structural and normalized-overlap checks. The experiment setup is recorded in data/annotations/phase2_experiment.json and reports/methodology.md. The TF-IDF logistic regression baseline has been trained and selected using validation results. The MLP baseline is also trained with the same TF-IDF settings. Both selected models have now been evaluated on the reserved test set, without further tuning. The final scores are recorded below.
-
-### Classical baseline commands
-
-```powershell
-.\.venv\Scripts\python.exe src\train_classical.py
-.\.venv\Scripts\python.exe src\train_classical.py --predict "Which organ pumps blood?"
-```
-
-Training verifies the fixed training/validation data fingerprints, evaluates the predeclared six candidates and saves the selected pipeline to models/classical.joblib. It does not read or score test records. Validation metrics, per-class results, confusion matrix and predictions are saved in reports/phase2_classical_validation.json. Install the updated requirements-lock.txt before running on another machine. The saved model is regenerated locally rather than committed.
-
-### Neural baseline commands
-
-```powershell
-.\.venv\Scripts\python.exe src\train_neural.py
-.\.venv\Scripts\python.exe src\train_neural.py --predict "Which organ pumps blood?"
-```
-
-Run the classical baseline first because the neural script verifies and includes its validation comparison. The neural script reuses its data and metric helpers. Neural results are saved in reports/phase2_neural_validation.json, and the pipeline in models/neural.joblib. Both models now have fixed-test results; the cumulative PDF now includes the three-page Phase 2 section. The validation JSON files preserve the earlier model-selection stage.
-
-### Fixed-test evaluation
-
-```powershell
-.\.venv\Scripts\python.exe src\evaluate_baselines.py
-```
-
-Run both training commands first when reproducing from scratch. Evaluation verifies the selected artifacts and data, then scores without fitting. A repeat evaluation verifies unchanged selected settings, data and results and preserves the original comparison and artifact hashes. Retrained model serialization may have different hashes even when predictions match. Final predictions, confusion matrices, data fingerprints and model hashes are in reports/phase2_test_comparison.json. Keep the selected settings and fixed test set for Phase 3; do not retune these baselines from test scores.
-
-| Model | Test accuracy | Test macro-F1 |
-|---|---:|---:|
-| Logistic regression | 53.00% | 0.4104 |
-| MLP | 53.00% | 0.3561 |
-| Training-majority reference | 44.00% | 0.1528 |
-
-Neither model reaches the 85% accuracy / 0.80 macro-F1 subject-classification targets. The small, imbalanced training sample and curated test set limit interpretation. These are classification scores, not science-answer accuracy.
-
-## Phase 2 completion and submission
-
-Local technical deliverables are prepared: both baselines, fixed splits and searches, validation and final test metrics, per-class results and confusion matrices, exact dependencies, reproduction instructions, AI disclosure and the cumulative PDF. Phase 2 occupies pages 4-6 (three pages), within the required 2-4 page phase-report length. The existing four Markdown reports were retained.
-
-A separate-folder run in the current locked environment reproduced both candidate searches, selected parameters and all validation/test predictions and metrics. This was not a fresh environment installation or cross-platform check. Re-evaluation with regenerated artifacts also passed while preserving the original comparison.
-
-The local Git check on 24 November found no Phase 2 commits or phase-2 tag. Commit/upload and tag creation remain pending. The course requires regular commits throughout the phase; that item is not marked complete. Confirm the actual deadline before claiming an on-time release. Keep the existing phase-1 tag unchanged.
+SciQ by Johannes Welbl, Nelson F. Liu and Matt Gardner, *Crowdsourcing Multiple Choice Science Questions* (2017), distributed by AI2. [Dataset](https://huggingface.co/datasets/allenai/sciq). [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Derived data retain attribution and noncommercial restrictions. English-only coverage, curation, source errors, label subjectivity, AI self-review and a previously observed test set limit interpretation. Classification scores do not measure science-answer accuracy, retrieval quality or learning outcomes.

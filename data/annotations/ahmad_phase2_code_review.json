@@ -1,0 +1,44 @@
+{
+  "student": "Ahmad Zabet",
+  "status": "pending_student_explanation",
+  "created_date": "2026-12-08",
+  "scope": "Explanation of Phase 2 code; no student understanding is inferred from Codex execution.",
+  "questions": [
+    {
+      "topic": "TF-IDF",
+      "prompt": "Explain why the vocabulary and IDF are fitted on training questions only.",
+      "student_response": null,
+      "confirmed": false
+    },
+    {
+      "topic": "model selection",
+      "prompt": "Explain why we choose settings using validation macro-F1 rather than test accuracy.",
+      "student_response": null,
+      "confirmed": false
+    },
+    {
+      "topic": "MLP",
+      "prompt": "Explain the hidden layer, alpha and the training/validation gap.",
+      "student_response": null,
+      "confirmed": false
+    },
+    {
+      "topic": "fair balancing",
+      "prompt": "Explain how both revised models receive the same training-only sample weights.",
+      "student_response": null,
+      "confirmed": false
+    },
+    {
+      "topic": "integrity",
+      "prompt": "Explain how IDs and fingerprints detect changes to the fixed experiment.",
+      "student_response": null,
+      "confirmed": false
+    },
+    {
+      "topic": "results",
+      "prompt": "Explain equal 53% accuracy but different macro-F1, and why the old results are preserved.",
+      "student_response": null,
+      "confirmed": false
+    }
+  ]
+}
