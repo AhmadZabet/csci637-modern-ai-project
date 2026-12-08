@@ -202,3 +202,18 @@ The same inverse-frequency sample-weight vector was passed to both estimators; L
 The revised frozen train/validation arrays are in data/annotations/phase2_revision_frozen_data.json. Full class counts and provenance are in reports/phase2_revision_validation.json. Per-class scores, confusion matrices and every prediction are in reports/phase2_revision_test.json. The AI ledger and protocol are separate annotation records.
 
 Separate-folder and public-output-directory reproduction checks passed, including unchanged original model hashes, AI-draft rejection and source-hash mismatch rejection. The locked environment was reused; no fresh dependency installation or expert label audit was performed. See reports/phase2_revision_verification.json and README.md for commands. The latest separate and cumulative PDFs reflect this revision. Ahmad code explanation and correction commit/upload remain pending before Phase 3.
+
+## Phase 3 setup (9 December 2026)
+
+Phase 3 will fine-tune the compact pretrained BERT-Mini encoder (prajjwal1/bert-mini, four layers, hidden size 256) for the same four-subject classification task. The exact pretrained revision is pinned in data/annotations/phase3_experiment.json. Its model card declares MIT licensing. The selected model fits local CPU training; the laptop has about 16 GB RAM and no detected CUDA GPU.
+
+The original Python 3.15 Phase 2 environment is retained. Phase 3 uses a separate Python 3.12 .venv-phase3 environment because Windows PyTorch currently supports Python 3.10-3.14. Dependency installation is in progress; no transformer has been trained or evaluated yet.
+
+The frozen expanded training/validation inputs remain 1,014/207, with the same data fingerprint as the corrected baselines. Only question text is an input. Both the 100 test IDs and the baseline comparison report remain unchanged. Full encoder fine-tuning will compare learning rates 2e-5 and 5e-5 over six epochs each, with seed 637, batch size 16, max length 128, AdamW, 0.01 weight decay, 10% linear warmup and gradient clipping at 1.0. Training-only class-balanced weights match the revised baselines. Checkpoint selection uses validation macro-F1 then accuracy, with the declared iteration-order tie break. Test questions are excluded from training and tuning.
+
+Remaining work: compatible environment and model download, fine-tuning, three-model comparison, categorized error analysis with examples, linked model weights, a 2-4 page Phase 3 report, disclosure/reproduction instructions, regular progress commits and phase-3 release tagging. No performance target achievement, code-review completion or hosted weight link is asserted at setup.
+
+
+### Phase 3 setup verification
+
+The separate Python 3.12 environment and exact dependencies are recorded in requirements-phase3-lock.txt. The pinned pretrained BERT-Mini checkpoint loaded successfully. A two-training-question forward/backward check produced finite nonzero encoder gradients while leaving encoder parameters unchanged; no optimizer update or test access occurred. The new four-label head is randomly initialized. Actual package versions, parameter counts and pretrained-file hashes are recorded in reports/phase3_setup_check.json and the experiment setup. The training script is prepared but full fine-tuning has not started.

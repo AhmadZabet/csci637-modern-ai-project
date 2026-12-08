@@ -79,3 +79,8 @@ The same inverse-frequency sample-weight vector was passed to both estimators; L
 The revised frozen train/validation arrays are in data/annotations/phase2_revision_frozen_data.json. Full class counts and provenance are in reports/phase2_revision_validation.json. Per-class scores, confusion matrices and every prediction are in reports/phase2_revision_test.json. The AI ledger and protocol are separate annotation records.
 
 Separate-folder and public-output-directory reproduction checks passed, including unchanged original model hashes, AI-draft rejection and source-hash mismatch rejection. The locked environment was reused; no fresh dependency installation or expert label audit was performed. See reports/phase2_revision_verification.json and README.md for commands. The latest separate and cumulative PDFs reflect this revision. Ahmad code explanation and correction commit/upload remain pending before Phase 3.
+
+
+## Phase 3 setup verification (9 December 2026)
+
+Phase 3 reuses exactly the revised frozen 1,014 training / 207 validation inputs. Their canonical JSON fingerprint matches both corrected Phase 2 reports. The 100 test IDs remain fixed and were not loaded by the setup check. Separate Python 3.12 dependencies avoid changing the Phase 2 Python 3.15 environment. BERT-Mini is pinned to revision 5e123abc2480f0c4b4cac186d3b3f09299c258fc. Pretrained config, vocabulary and checkpoint hashes are recorded. The model/tokenizer and encoder-gradient check passed without an optimizer update. This is an environment/model-loading check, not a completed fine-tuning experiment or reproduction of future Phase 3 results.

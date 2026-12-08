@@ -1,0 +1,33 @@
+{
+  "stage": "setup_check_only_no_optimizer_update",
+  "base_model": {
+    "name": "prajjwal1/bert-mini",
+    "revision": "5e123abc2480f0c4b4cac186d3b3f09299c258fc",
+    "license": "MIT (model card metadata)",
+    "source": "https://huggingface.co/prajjwal1/bert-mini",
+    "architecture": "4 BERT encoder layers, hidden size 256; new four-class head",
+    "reason": "Compact pretrained BERT-family encoder for CPU training on a 16 GB laptop."
+  },
+  "sizes": {
+    "train": 1014,
+    "validation": 207
+  },
+  "parameters": 11171588,
+  "trainable_parameters": 11171588,
+  "encoder_gradient_check": true,
+  "optimizer_update": false,
+  "test_loaded": false,
+  "device": "cpu",
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "transformers": "5.27.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "scikit-learn": "1.9.1"
+  },
+  "base_file_sha256": {
+    "config.json": "d32ac9faf7e47097bea0395fd2e0cc8afc9ce038ad7fa41bdffa37386972b524",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+    "pytorch_model.bin": "f7902e759e678cf77852a40a710e79bb83acb475c44c177773246d610818a5db"
+  }
+}

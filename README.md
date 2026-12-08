@@ -8,7 +8,7 @@ The 8 December correction now uses 1,014 training and 207 validation questions, 
 
 AI review was performed directly by Codex in this chat: question-first proposals followed by source-context self-review, not a separate independent model/API. The ledger contains 570 judgments (520 accepts, nine revised subjects, 41 exclusions); 74 expansion exclusions include 33 earlier student-approved exclusions. Existing approvals are preserved; new AI decisions are not attributed to Ahmad. No new formal manual accuracy audit was performed or 200-item-compliance claim inferred. Stored labels and judgments are reproducible editorial inputs, not expert ground truth. Ahmad reported the classroom allowance for AI judging; no written policy was independently retrieved.
 
-Phase 3 training has not started. Remaining: Ahmad's code-explanation review and commit/upload of these corrections. No more bulk manual label-approval batches are required by this workflow.
+Phase 3 experiment setup is recorded; transformer training has not started. Remaining: Ahmad's code-explanation review and commit/upload of these corrections. No more bulk manual label-approval batches are required by this workflow.
 
 ## Reports and records
 
@@ -59,3 +59,20 @@ For historical reproduction, train_classical.py and train_neural.py retain their
 ## Source and limits
 
 SciQ by Johannes Welbl, Nelson F. Liu and Matt Gardner, *Crowdsourcing Multiple Choice Science Questions* (2017), distributed by AI2. [Dataset](https://huggingface.co/datasets/allenai/sciq). [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). Derived data retain attribution and noncommercial restrictions. English-only coverage, curation, source errors, label subjectivity, AI self-review and a previously observed test set limit interpretation. Classification scores do not measure science-answer accuracy, retrieval quality or learning outcomes.
+
+## Phase 3 progress
+
+The checked experiment setup is in data/annotations/phase3_experiment.json. Phase 3 uses a separate Python 3.12 environment (.venv-phase3), the pinned BERT-Mini checkpoint, and exactly the corrected Phase 2 splits. Environment and pinned-checkpoint setup checks passed. No transformer has been fine-tuned or test-scored, and no hosted fine-tuned weights exist yet.
+
+### Phase 3 environment and commands
+
+Phase 3 uses Python 3.12 in .venv-phase3, separate from the original Python 3.15 environment. On this machine it was created with the available Codex runtime Python 3.12.16. On another machine install Python 3.12 and use `py -3.12 -m venv .venv-phase3`. Keep both virtual environments ignored by Git.
+
+```powershell
+.\.venv-phase3\Scripts\python.exe -m pip install -r requirements-phase3-lock.txt
+.\.venv-phase3\Scripts\python.exe src\train_transformer.py
+```
+
+The default command checks the frozen revised Phase 2 input hash, loads the pinned pretrained checkpoint, and exercises encoder gradients on two training questions without an optimizer step. It records reports/phase3_setup_check.json. It does not load test questions, fine-tune the model or report accuracy. The new four-class head is initially random; initialization messages are expected.
+
+The next training step is `.\.venv-phase3\Scripts\python.exe src\train_transformer.py --train`. Its declared two-learning-rate/six-epoch search selects checkpoints on validation macro-F1, saves the best model under models/phase3_transformer/best and records reports/phase3_validation.json. Weights remain ignored by Git. Test comparison, error analysis, linked trained weights and the Phase 3 report remain separate unfinished steps.

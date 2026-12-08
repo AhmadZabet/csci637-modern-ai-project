@@ -1,0 +1,92 @@
+{
+  "phase": "Phase 3 transformer fine-tuning",
+  "created_date": "2026-12-09",
+  "status": "environment_and_pinned_checkpoint_checked_no_fine_tuning",
+  "task": "Four-class science question subject classification",
+  "classes": [
+    "Biology",
+    "Chemistry",
+    "Physics",
+    "Earth and Space Science"
+  ],
+  "base_model": {
+    "name": "prajjwal1/bert-mini",
+    "revision": "5e123abc2480f0c4b4cac186d3b3f09299c258fc",
+    "license": "MIT (model card metadata)",
+    "source": "https://huggingface.co/prajjwal1/bert-mini",
+    "architecture": "4 BERT encoder layers, hidden size 256; new four-class head",
+    "reason": "Compact pretrained BERT-family encoder for CPU training on a 16 GB laptop.",
+    "parameters_with_classifier": 11171588,
+    "files_sha256": {
+      "config.json": "d32ac9faf7e47097bea0395fd2e0cc8afc9ce038ad7fa41bdffa37386972b524",
+      "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "pytorch_model.bin": "f7902e759e678cf77852a40a710e79bb83acb475c44c177773246d610818a5db"
+    }
+  },
+  "data": {
+    "frozen_train_validation": "data/annotations/phase2_revision_frozen_data.json",
+    "sha256": "44763685f4c2570ee863cd8c086aef52f05cfd1d10815c0e3eeabe424e5cf835",
+    "sizes": {
+      "train": 1014,
+      "validation": 207,
+      "test": 100
+    },
+    "test": "data/evaluation/phase1_evaluation_v2.json",
+    "test_model_fields_sha256": "a693a5c19c4b2de4dbadd29f38aa0fe5f0af454b72a0420d22ddbb0ad51b411b",
+    "test_protocol": "Unchanged original 100 test IDs. Previously observed in Phases 1-2; future comparison is not a pristine first test. No test-guided selection."
+  },
+  "input": "Question text only. Exclude answers, options, supporting passages, IDs and review metadata.",
+  "training": {
+    "method": "Full fine-tuning of all encoder parameters and classification head; no LoRA",
+    "learning_rates": [
+      2e-05,
+      5e-05
+    ],
+    "epochs_per_learning_rate": 6,
+    "batch_size": 16,
+    "max_length": 128,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "scheduler": "linear learning-rate decay",
+    "gradient_clip_norm": 1.0,
+    "random_seed": 637,
+    "cpu_threads": 4,
+    "device": "cpu",
+    "weighting": "Use n_train/(4*class_count) weights from training labels only, matching revised baselines. Multiply per-example cross entropy by the corresponding training weight, then average.",
+    "selection": "Validation macro-F1, then accuracy; exact ties prefer lower learning rate, then earlier epoch (declared iteration order).",
+    "test_access": "Training must not read test questions or labels."
+  },
+  "comparison": {
+    "baselines": "reports/phase2_revision_test.json",
+    "metrics": [
+      "accuracy",
+      "macro_f1",
+      "per_class_precision_recall_f1_support",
+      "confusion_matrix"
+    ],
+    "error_analysis": "Group test errors by interpretable categories and show source-linked examples. No new tuning after error inspection."
+  },
+  "environment": {
+    "python": "3.12",
+    "venv": ".venv-phase3",
+    "reason": "Original Phase 2 Python 3.15 environment is not supported by Windows PyTorch; preserve it separately.",
+    "cpu": "Intel Core i5-13420H",
+    "memory_gb": 15.7,
+    "gpu": "Intel UHD Graphics; no CUDA GPU detected",
+    "versions": {
+      "torch": "2.15.0+cpu",
+      "transformers": "5.27.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0",
+      "scikit-learn": "1.9.1"
+    }
+  },
+  "deliverables": {
+    "model": "models/phase3_transformer/ (ignored by Git)",
+    "report": "2-4 page Phase 3 section and standalone PDF",
+    "weights_link": "Pending trained artifact and hosting choice; do not commit weight binaries.",
+    "release_tag": "phase-3 after completed review/submission; keep previous tags unchanged."
+  },
+  "pending_student_review": "Phase 2 personal code-explanation record remains pending; starting Phase 3 does not mark it complete."
+}
