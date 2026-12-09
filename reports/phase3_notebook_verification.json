@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "notebook": "notebooks/phase3_transformer_review.ipynb",
+  "status": "all_cells_executed_successfully",
+  "code_cells": 9,
+  "cell_source_sha256": "4bcee8d065e428beb610655cd3effa25c15ae20a8fa426e14d8f3dbddddd3fc9",
+  "executed_notebook_sha256": "28e5746f92516283a6535babc42e4bb284194c20bb92c7e718a0f9bc97c5fb2b",
+  "versions": {
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0",
+    "matplotlib": "3.11.2",
+    "torch": "2.15.0+cpu",
+    "transformers": "5.27.0"
+  },
+  "training_dependencies_still_match_original_lock": true,
+  "frozen_artifacts_unchanged": true,
+  "training_or_retuning_performed": false,
+  "network_calls_from_notebook": false,
+  "scope": "Read recorded JSON, display tables/plots, verify checkpoint hashes, offline saved-model inference. Not full retraining.",
+  "student_personal_review": "Not asserted",
+  "github_changes": "None",
+  "charts_visually_inspected": true,
+  "optional_progress_widget_warning_handled": true
+}

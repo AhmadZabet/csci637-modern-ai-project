@@ -28,6 +28,20 @@ Extract the ZIP and follow `phase3-bert-mini/README.txt` for offline inference. 
 
 Ahmad handled the commit/push and release publication. Public download checks passed. The packaged README and disclosure remain the original snapshots from package preparation; this current document records the later publication status.
 
+## Phase 3 presentation notebook
+
+Open [the executed Phase 3 notebook](notebooks/phase3_transformer_review.ipynb) to review the data splits, training settings, validation history, three-model comparison, confusion matrices, representative errors and a saved-model example. Outputs are included for inspection on GitHub. No cell retrains a model or rewrites experiment results.
+
+To run it locally in VS Code, use the Python and Jupyter extensions, install the notebook dependencies, and select `.venv-phase3` as the notebook kernel:
+
+```powershell
+.\.venv-phase3\Scripts\python.exe -m pip install -r requirements-notebook-lock.txt
+```
+
+The recorded training dependency locks remain unchanged; the notebook lock adds Jupyter execution and plotting support. Tables and plots use committed JSON files. The final example also needs the trained checkpoint: use the existing `models/phase3_transformer/best/`, or manually download the release ZIP, verify its checksum and extract it under `models/phase3_transformer/released/` so that `phase3-bert-mini/model/` is inside that folder. Select **Run All** after those steps. The notebook makes no network requests.
+
+All notebook cells were executed with the existing Phase 3 environment and saved checkpoint. Checks confirmed unchanged data, results, weight files and original training dependencies. This verifies the notebook, not a second training run or fresh dependency installation. See `reports/phase3_notebook_verification.json`. The notebook is a post-release local addition; it is not present in the existing `phase-3` tag until Ahmad chooses how to submit this follow-up. No existing tag was moved and no GitHub action was performed.
+
 ## Reports and records
 
 | File | Purpose |
