@@ -18,7 +18,7 @@ endobj
 <<
 /Type /Catalog
 /Pages 2 0 R
-/Outlines 48 0 R
+/Outlines 50 0 R
 >>
 endobj
 4 0 obj
@@ -2652,13 +2652,13 @@ endobj
 endobj
 41 0 obj
 <<
-/Annots [ 42 0 R 43 0 R ]
-/Contents 44 0 R
+/Annots [ 42 0 R 43 0 R 44 0 R 45 0 R ]
+/Contents 46 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Resources <<
 /Font <<
 /F1 31 0 R
-/F1-0 45 0 R
+/F1-0 47 0 R
 /F2 33 0 R
 /F3 34 0 R
 >>
@@ -2676,10 +2676,10 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057huggingface\056co\057prajjwal1\057bert\055mini)
+/URI (https\072\057\057github\056com\057AhmadZabet\057csci637\055modern\055ai\055project\057releases\057tag\057phase\0553)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 66.51 216.8898 223.56 227.6898 ]
+/Rect [ 227.97 469.4898 333.57 481.4898 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -2689,17 +2689,43 @@ endobj
 /A <<
 /S /URI
 /Type /Action
-/URI (https\072\057\057huggingface\056co\057datasets\057allenai\057sciq)
+/URI (https\072\057\057github\056com\057AhmadZabet\057csci637\055modern\055ai\055project\057releases\057download\057phase\0553\057phase3\055bert\055mini\056zip)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 241.074 216.8898 343.62 227.6898 ]
+/Rect [ 455.3 469.4898 534.77 481.4898 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 44 0 obj
 <<
-/Length 5276
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057huggingface\056co\057prajjwal1\057bert\055mini)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 66.51 190.4898 223.56 201.2898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+45 0 obj
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057huggingface\056co\057datasets\057allenai\057sciq)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 241.074 190.4898 343.62 201.2898 ]
+/Subtype /Link
+/Type /Annot
+>>
+endobj
+46 0 obj
+<<
+/Length 5491
 >>
 stream
 q
@@ -2759,41 +2785,41 @@ BT 1 0 0 1 0 14 Tm 11.5 TL /F2 9 Tf 0 0 0 rg (Selected model.safetensors SHA-256
 Q
 Q
 q
-1 0 0 1 54 441.8898 cm
+1 0 0 1 54 415.4898 cm
 q
-BT 1 0 0 1 0 29.6 Tm 13.2 TL /F2 10 Tf 0 0 0 rg (Delivery status:) Tj /F1 10 Tf ( Trained weight binaries remain local and excluded from Git. A hosted download link and) Tj T* (phase-3 submission/tag are still pending. This report does not claim their completion. Earlier phases remain in) Tj T* (the cumulative report; this standalone section is four pages.) Tj T* ET
+BT 1 0 0 1 0 56 Tm 13.2 TL /F2 10 Tf 0 0 0 rg (Delivery status:) Tj /F1 10 Tf ( Ahmad published the ) Tj (phase-3 GitHub release) Tj ( on 9 December 2026. The ) Tj (trained-model ZIP) Tj  T* (and its checksum download successfully; the downloaded ZIP matches the verified local SHA-256. Binaries) Tj T* (remain outside Git code history. Codex performed read-only public checks; Ahmad handled publication.) Tj T* (Personal code explanation and any separate course-portal submission remain unconfirmed. The archive) Tj T* (retains documentation snapshots from packaging time.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 54 417.8898 cm
+1 0 0 1 54 391.4898 cm
 q
 .070588 .403922 .47451 rg
 BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (8 Limitations and AI disclosure) Tj T* ET
 Q
 Q
 q
-1 0 0 1 54 331.6898 cm
+1 0 0 1 54 305.2898 cm
 q
 0 0 0 rg
 BT 1 0 0 1 0 69.2 Tm /F1 10 Tf 13.2 TL (The train/validation labels mix human confirmations and AI source-context self-review. The same Codex) Tj T* (assistant proposed and judged AI labels, without independent expert validation or a blinded gold-standard) Tj T* (audit. This can affect selection and measured performance. The 100 curated test items were previously seen,) Tj T* (include 16 adaptations, and represent only four primary subject labels. Interdisciplinary boundaries are) Tj T* (imperfect. A single seed and two learning rates provide limited coverage; targets were not relaxed after) Tj T* (observing results.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 54 258.6898 cm
+1 0 0 1 54 232.2898 cm
 q
 0 0 0 rg
 BT 1 0 0 1 0 56 Tm /F1 10 Tf 13.2 TL (Codex helped clarify concepts, implement and debug preparation/training/evaluation code, draft and) Tj T* (self-review labels, run experiments, inspect errors and prepare documentation and PDFs. AI_USE.md records) Tj T* (the contribution and actual student approvals. Personal explanation/review of the newer code remains) Tj T* (pending; no student approval of the new error categories or grade change is asserted. Phase 4 retrieval and) Tj T* (answer generation have not been implemented here.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 54 234.6898 cm
+1 0 0 1 54 208.2898 cm
 q
 .070588 .403922 .47451 rg
 BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (References and supporting records) Tj T* ET
 Q
 Q
 q
-1 0 0 1 54 193.1898 cm
+1 0 0 1 54 166.7898 cm
 q
 BT 1 0 0 1 0 25.5 Tm 11.5 TL /F1 9 Tf 0 0 0 rg ([1] ) Tj (Pinned BERT-Mini model card and files) Tj (. [2] ) Tj (AllenAI SciQ dataset card) Tj (. [3] requirements-phase3-lock.txt and) Tj T* (README.md. Experiment records: phase3_validation.json; phase3_training_verification.json;) Tj T* (phase3_test_comparison.json; phase3_error_analysis.json \(all under reports/\).) Tj T* ET
 Q
@@ -2828,7 +2854,7 @@ Q
 
 endstream
 endobj
-45 0 obj
+47 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -2837,61 +2863,61 @@ endobj
 /Type /Font
 >>
 endobj
-46 0 obj
+48 0 obj
 <<
 /D [ 4 0 R /Fit ]
 /S /GoTo
 >>
 endobj
-47 0 obj
-<<
-/A 46 0 R
-/Title (Phase 1 \055 Data and evaluation)
-/Parent 48 0 R
-/Count 0
-/Next 50 0 R
->>
-endobj
-48 0 obj
-<<
-/First 47 0 R
-/Count 3
-/Last 52 0 R
->>
-endobj
 49 0 obj
 <<
-/D [ 17 0 R /Fit ]
-/S /GoTo
->>
-endobj
-50 0 obj
-<<
-/A 49 0 R
-/Title (Phase 2 \055 Revised baselines)
-/Prev 47 0 R
-/Parent 48 0 R
+/A 48 0 R
+/Title (Phase 1 \055 Data and evaluation)
+/Parent 50 0 R
 /Count 0
 /Next 52 0 R
 >>
 endobj
+50 0 obj
+<<
+/First 49 0 R
+/Count 3
+/Last 54 0 R
+>>
+endobj
 51 0 obj
 <<
-/D [ 29 0 R /Fit ]
+/D [ 17 0 R /Fit ]
 /S /GoTo
 >>
 endobj
 52 0 obj
 <<
 /A 51 0 R
+/Title (Phase 2 \055 Revised baselines)
+/Prev 49 0 R
+/Parent 50 0 R
+/Count 0
+/Next 54 0 R
+>>
+endobj
+53 0 obj
+<<
+/D [ 29 0 R /Fit ]
+/S /GoTo
+>>
+endobj
+54 0 obj
+<<
+/A 53 0 R
 /Title (Phase 3 \055 Transformer fine\055tuning)
-/Prev 50 0 R
-/Parent 48 0 R
+/Prev 52 0 R
+/Parent 50 0 R
 /Count 0
 >>
 endobj
 xref
-0 53
+0 55
 0000000000 65535 f 
 0000000015 00000 n 
 0000000136 00000 n 
@@ -2934,23 +2960,25 @@ xref
 0000052452 00000 n 
 0000058385 00000 n 
 0000058493 00000 n 
-0000058766 00000 n 
-0000058977 00000 n 
-0000059192 00000 n 
-0000064521 00000 n 
-0000064629 00000 n 
-0000064678 00000 n 
-0000064789 00000 n 
-0000064847 00000 n 
-0000064897 00000 n 
-0000065019 00000 n 
-0000065069 00000 n 
+0000058780 00000 n 
+0000059044 00000 n 
+0000059345 00000 n 
+0000059556 00000 n 
+0000059771 00000 n 
+0000065315 00000 n 
+0000065423 00000 n 
+0000065472 00000 n 
+0000065583 00000 n 
+0000065641 00000 n 
+0000065691 00000 n 
+0000065813 00000 n 
+0000065863 00000 n 
 trailer
 <<
-/Size 53
+/Size 55
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-65187
+65981
 %%EOF

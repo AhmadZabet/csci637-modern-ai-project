@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "status": "local_package_verified_not_uploaded",
+  "status": "public_release_and_downloads_verified",
   "archive": "models/phase3_transformer/delivery/phase3-bert-mini.zip",
   "archive_bytes": 41645172,
   "archive_sha256": "7d6d45681248fde243728f2e201d7aa76efe900889f8c903b027d2136d2bd009",
@@ -28,6 +28,23 @@
   },
   "verification_scope": "Offline checkpoint reload and validation inference; no retraining or new test evaluation.",
   "network_actions": "None; model loading explicitly offline. No Git or GitHub operations performed.",
-  "hosted_url": null,
-  "upload_responsibility": "Ahmad will review and upload himself if desired."
+  "hosted_url": "https://github.com/AhmadZabet/csci637-modern-ai-project/releases/download/phase-3/phase3-bert-mini.zip",
+  "upload_responsibility": "Ahmad published the release himself; Codex performed read-only verification.",
+  "packaging_status_original": "local_package_verified_not_uploaded",
+  "public_release_verification": {
+    "date": "2026-12-09",
+    "release_url": "https://github.com/AhmadZabet/csci637-modern-ai-project/releases/tag/phase-3",
+    "tag": "phase-3",
+    "draft": false,
+    "published_at_utc": "2026-12-09T01:07:22Z",
+    "zip_url": "https://github.com/AhmadZabet/csci637-modern-ai-project/releases/download/phase-3/phase3-bert-mini.zip",
+    "checksum_url": "https://github.com/AhmadZabet/csci637-modern-ai-project/releases/download/phase-3/phase3-bert-mini.zip.sha256",
+    "downloaded_bytes": 41645172,
+    "downloaded_sha256": "7d6d45681248fde243728f2e201d7aa76efe900889f8c903b027d2136d2bd009",
+    "github_asset_digest_matches_local": true,
+    "downloaded_zip_matches_local": true,
+    "checksum_attachment_matches_download": true,
+    "tagged_readme_contains_download_link": true,
+    "method": "Unauthenticated read-only GitHub API, asset downloads and tagged raw README; no remote mutations."
+  }
 }

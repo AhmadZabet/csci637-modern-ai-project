@@ -1,6 +1,6 @@
 # Phase 1 methodology and corrections
 
-**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. The four-page Phase 3 PDF and ten-page cumulative PDF are prepared and visually checked. Linked trained weights and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
+**Latest status, 9 December 2026:** Phase 3 training, frozen test comparison, error analysis and reports are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions; targets remain unmet. Ahmad published the phase-3 release and both model attachments. Read-only checks verified the public ZIP download, matching checksum file and download link in the tagged README. The standalone report has four pages and the cumulative report ten. Ahmad's personal code explanation and any separate course-portal submission remain unconfirmed. Earlier dated sections preserve historical stages; this status supersedes their pending-publication statements. No post-test model or label changes were made.
 
 
 Student Ahmad Zabet. Correction date 17 November 2026. The original grade was 7.0 out of 10. This ledger responds to the instructor's own Ahmad Zabet section on pages 6 and 7.
@@ -290,3 +290,7 @@ Earth and Space Science contributes 9 of the 20 transformer errors; six of its 1
 ### Phase 3 PDF delivery (9 December 2026)
 
 The standalone `reports/phase3-report.pdf` is four pages. The cumulative `reports/project-report.pdf` is ten pages: the existing six Phase 1-2 pages are preserved, and Phase 3 occupies pages 7-10. Training settings, validation/test distinctions, all three confusion matrices, representative mistakes, reproduction instructions, AI disclosure and delivery limits are included. Page images were inspected for layout and tables. A hosted trained-weight link, personal code explanation and final submission remain outstanding; no score, test label or model was changed.
+
+### Phase 3 publication verification (9 December 2026)
+
+Ahmad published the [phase-3 release](https://github.com/AhmadZabet/csci637-modern-ai-project/releases/tag/phase-3). The public ZIP download is 41,645,172 bytes and matches the verified package SHA-256; its checksum attachment also matches. The phase-3 tagged README includes the download link. Verification evidence is recorded in `reports/phase3_package_verification.json`. Codex used read-only requests and made only local documentation updates. Existing tags and the released package are preserved. Personal explanation of the newer code and any course-portal submission remain unconfirmed.

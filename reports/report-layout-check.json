@@ -20,5 +20,17 @@
       "phase3-report.pdf": "e5eea5bd174a690d2e811d716b8d1b589a8b36ac193f7c00fdd21a2dad1dbbe9",
       "project-report.pdf": "9c1497481f34334d18b6e6d581bad3b55d436b32a5b87dfeec16f8dce1f68ebb"
     }
+  },
+  "phase3_publication_update": {
+    "date": "2026-12-09",
+    "changed_pages": "Standalone 4; cumulative 10",
+    "changed_pages_rendered_and_visually_inspected": true,
+    "first_nine_cumulative_pages_text_unchanged": true,
+    "standalone_pages": 4,
+    "cumulative_pages": 10,
+    "files_sha256": {
+      "phase3-report.pdf": "cf333f07bbd38c7d21dca901c3ce16434d70339b7ebd173334922afffbcffc31",
+      "project-report.pdf": "e578c0a9d487cfca9aa5617b3d6c36821330da3e271ba9d5a8eeff935285ec8e"
+    }
   }
 }

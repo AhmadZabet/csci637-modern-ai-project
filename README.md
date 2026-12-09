@@ -2,13 +2,13 @@
 
 Ahmad Zabet | CSCI637 | Dr. Maysaa Khalil | Fall 2026
 
-## Current status: Phase 3 reporting, 9 December 2026
+## Current status: Phase 3 release verified, 9 December 2026
 
-**Latest status, 9 December 2026:** Phase 3 fine-tuning, frozen test comparison and descriptive error analysis are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions. Targets remain unmet. No models or test labels were changed after scoring. The four-page Phase 3 PDF and ten-page cumulative PDF are prepared and visually checked. Planned trained-weight download links are listed below; release publication and submission remain pending; Ahmad's personal code-explanation review is not marked complete. Earlier dated sections preserve historical stages and are superseded by this status where applicable.
+**Latest status, 9 December 2026:** Phase 3 training, frozen test comparison, error analysis and reports are complete. BERT-Mini scores 80% accuracy / 0.7551 macro-F1 versus revised LR 77% / 0.7148 and MLP 78% / 0.7293 on the same 100 questions; targets remain unmet. Ahmad published the phase-3 release and both model attachments. Read-only checks verified the public ZIP download, matching checksum file and download link in the tagged README. The standalone report has four pages and the cumulative report ten. Ahmad's personal code explanation and any separate course-portal submission remain unconfirmed. Earlier dated sections preserve historical stages; this status supersedes their pending-publication statements. No post-test model or label changes were made.
 
 ## Phase 3 trained-model downloads
 
-**Publication status:** Ahmad has attached the verified ZIP and checksum to a draft GitHub release. The links below are planned public URLs; they will work only after he publishes the release with tag `phase-3`. They have not yet been verified as public downloads.
+**Publication status:** Ahmad published the `phase-3` release on 9 December 2026. Both attachments are public. The ZIP was downloaded and its SHA-256 matched the verified local package; the published checksum file also matched. The tagged README contains the model download link. These checks were read-only; Codex did not publish or modify the release.
 
 - [Phase 3 release page](https://github.com/AhmadZabet/csci637-modern-ai-project/releases/tag/phase-3)
 - [Trained BERT-Mini package (ZIP, approximately 40 MB)](https://github.com/AhmadZabet/csci637-modern-ai-project/releases/download/phase-3/phase3-bert-mini.zip)
@@ -26,7 +26,7 @@ Expected SHA-256: `7d6d45681248fde243728f2e201d7aa76efe900889f8c903b027d2136d2bd
 
 Extract the ZIP and follow `phase3-bert-mini/README.txt` for offline inference. The model classifies question subjects; it does not generate science answers. Test performance is 80% accuracy and 0.7551 macro-F1. Package integrity and all 207 validation predictions were checked locally; the verification record is `reports/phase3_package_verification.json`.
 
-Ahmad will commit/push this README update and publish the release himself. Publication and a public-download check remain pending.
+Ahmad handled the commit/push and release publication. Public download checks passed. The packaged README and disclosure remain the original snapshots from package preparation; this current document records the later publication status.
 
 ## Reports and records
 
@@ -133,4 +133,8 @@ The standalone `reports/phase3-report.pdf` is four pages. The cumulative `report
 
 The verified archive is `models/phase3_transformer/delivery/phase3-bert-mini.zip`, with a separate `.zip.sha256` checksum and `README.txt`. It contains the selected trained model, tokenizer, manifest, dependency locks, source attribution, AI disclosure and loading instructions. The archive and weight files stay inside the Git-ignored `models/` directory.
 
-An extracted copy loaded offline and reproduced all 207 recorded validation predictions and metrics. Payload fingerprints and the archive SHA-256 are recorded in `reports/phase3_package_verification.json`. This checks packaging and checkpoint loading, not repeated training. During local packaging, no Git/GitHub action, upload or release was performed. Ahmad subsequently reported creating a draft release with both assets attached. The planned public links are listed above; release publication and public-download verification remain pending.
+An extracted copy loaded offline and reproduced all 207 recorded validation predictions and metrics. Payload fingerprints and the archive SHA-256 are recorded in `reports/phase3_package_verification.json`. This checks packaging and checkpoint loading, not repeated training. During local packaging, no Git/GitHub action, upload or release was performed. Ahmad subsequently published the release with both assets attached. Public download and checksum checks passed; verified links are listed above.
+
+### Phase 3 publication verification (9 December 2026)
+
+Ahmad published the [phase-3 release](https://github.com/AhmadZabet/csci637-modern-ai-project/releases/tag/phase-3). The public ZIP download is 41,645,172 bytes and matches the verified package SHA-256; its checksum attachment also matches. The phase-3 tagged README includes the download link. Verification evidence is recorded in `reports/phase3_package_verification.json`. Codex used read-only requests and made only local documentation updates. Existing tags and the released package are preserved. Personal explanation of the newer code and any course-portal submission remain unconfirmed.
