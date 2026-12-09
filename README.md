@@ -106,3 +106,9 @@ All 20 BERT-Mini mistakes now have a source-linked primary category and an inter
 ### Phase 3 PDF delivery (9 December 2026)
 
 The standalone `reports/phase3-report.pdf` is four pages. The cumulative `reports/project-report.pdf` is ten pages: the existing six Phase 1-2 pages are preserved, and Phase 3 occupies pages 7-10. Training settings, validation/test distinctions, all three confusion matrices, representative mistakes, reproduction instructions, AI disclosure and delivery limits are included. Page images were inspected for layout and tables. A hosted trained-weight link, personal code explanation and final submission remain outstanding; no score, test label or model was changed.
+
+### Local trained-model package (9 December 2026)
+
+The verified archive is `models/phase3_transformer/delivery/phase3-bert-mini.zip`, with a separate `.zip.sha256` checksum and `README.txt`. It contains the selected trained model, tokenizer, manifest, dependency locks, source attribution, AI disclosure and loading instructions. The archive and weight files stay inside the Git-ignored `models/` directory.
+
+An extracted copy loaded offline and reproduced all 207 recorded validation predictions and metrics. Payload fingerprints and the archive SHA-256 are recorded in `reports/phase3_package_verification.json`. This checks packaging and checkpoint loading, not repeated training. No Git/GitHub action, upload or release was performed. Ahmad will review and upload the archive himself; the hosted download link and phase-3 submission remain pending.

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-09",
+  "status": "local_package_verified_not_uploaded",
+  "archive": "models/phase3_transformer/delivery/phase3-bert-mini.zip",
+  "archive_bytes": 41645172,
+  "archive_sha256": "7d6d45681248fde243728f2e201d7aa76efe900889f8c903b027d2136d2bd009",
+  "payload_file_sha256": {
+    "AI_USE.md": "07da0f468c2250957198525cb627d0b23cc22966f0749ff30a61f7f1146e5805",
+    "BASE_MODEL_CARD.md": "87ac33ecba7f6d8d493a93ff81b43f3d16a00609817e442e354fb551928227bd",
+    "experiment_summary.json": "6bcbfb1cf31c343e161408c2d7ec1ed8ac24ad6c80989c9ff11e1bd16d74079f",
+    "model/config.json": "ca7aaac4cace1684b88a805521356dcea97ca2a894899e3c86a7d7dfd2e28b43",
+    "model/model.safetensors": "98583bd2dda2644881717e200e8c4b3b86602cf7d2e215020c2e552821424cd8",
+    "model/tokenizer.json": "2fc687b11de0bc1b3d8348f92e3b49ef1089a621506c7661fbf3248fcd54947e",
+    "model/tokenizer_config.json": "d5f198fc6bb21d1aebcc77d587eb6a5cf03f836e75ecea827fbfb5298491e63c",
+    "model/training_manifest.json": "9439d17c41ecb117b60013a0dcd7e68295670e496355899d0d9352528517bd35",
+    "README.txt": "4d20d0baa327dc24218b69b0fac398aeec3a2f4d56375355dac32b023b7d72fa",
+    "requirements-phase3-lock.txt": "4730528e25e5f842ff6f7877a7013062626ad793e3a3d56421cb3a31399b0fec",
+    "requirements-phase3.txt": "01d5589bc0451a016463b76bdeb41eaffabee61feac2d4335591b577b679b74b"
+  },
+  "checks": {
+    "zip_crc_passed": true,
+    "extracted_file_hashes_match": true,
+    "offline_model_and_tokenizer_load": true,
+    "all_207_validation_predictions_match": true,
+    "validation_metrics_match": true,
+    "original_model_files_unchanged": true,
+    "frozen_data_and_results_unchanged": true
+  },
+  "verification_scope": "Offline checkpoint reload and validation inference; no retraining or new test evaluation.",
+  "network_actions": "None; model loading explicitly offline. No Git or GitHub operations performed.",
+  "hosted_url": null,
+  "upload_responsibility": "Ahmad will review and upload himself if desired."
+}

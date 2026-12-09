@@ -1,7 +1,7 @@
 {
   "phase": "Phase 3 transformer fine-tuning",
   "created_date": "2026-12-09",
-  "status": "training_test_analysis_and_pdfs_completed_weights_link_and_submission_pending",
+  "status": "local_model_package_and_reports_ready_hosting_and_submission_pending",
   "task": "Four-class science question subject classification",
   "classes": [
     "Biology",
@@ -91,8 +91,10 @@
       "cumulative_pages": 10,
       "phase3_pages": "7-10"
     },
-    "weights_link": "Pending trained artifact and hosting choice; do not commit weight binaries.",
-    "release_tag": "phase-3 after completed review/submission; keep previous tags unchanged."
+    "weights_link": "Not uploaded. Ahmad will upload the verified package himself and supply the actual URL.",
+    "release_tag": "phase-3 after completed review/submission; keep previous tags unchanged.",
+    "local_package": "models/phase3_transformer/delivery/phase3-bert-mini.zip",
+    "package_verification": "reports/phase3_package_verification.json"
   },
   "pending_student_review": "Phase 2 personal code-explanation record remains pending; starting Phase 3 does not mark it complete.",
   "selected_checkpoint": {
