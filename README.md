@@ -30,7 +30,7 @@ Ahmad handled the commit/push and release publication. Public download checks pa
 
 ## Phase 3 presentation notebook
 
-Open [the executed Phase 3 notebook](notebooks/phase3_transformer_review.ipynb) to review the data splits, training settings, validation history, three-model comparison, confusion matrices, representative errors and a saved-model example. Outputs are included for inspection on GitHub. No cell retrains a model or rewrites experiment results.
+Open [the executed Phase 3 notebook](notebooks/phase3_transformer_review.ipynb) to review the data splits, training settings, validation history, three-model comparison, confusion matrices, representative errors, a saved-model example and live reproduction on all 100 fixed test questions. Outputs are included for inspection on GitHub. No cell retrains a model or rewrites experiment results.
 
 To run it locally in VS Code, use the Python and Jupyter extensions, install the notebook dependencies, and select `.venv-phase3` as the notebook kernel:
 
@@ -38,7 +38,7 @@ To run it locally in VS Code, use the Python and Jupyter extensions, install the
 .\.venv-phase3\Scripts\python.exe -m pip install -r requirements-notebook-lock.txt
 ```
 
-The recorded training dependency locks remain unchanged; the notebook lock adds Jupyter execution and plotting support. Tables and plots use committed JSON files. The final example also needs the trained checkpoint: use the existing `models/phase3_transformer/best/`, or manually download the release ZIP, verify its checksum and extract it under `models/phase3_transformer/released/` so that `phase3-bert-mini/model/` is inside that folder. Select **Run All** after those steps. The notebook makes no network requests.
+The recorded training dependency locks remain unchanged; the notebook lock adds Jupyter execution and plotting support. Tables and plots use committed JSON files. The example and full test reproduction also need the trained checkpoint: use the existing `models/phase3_transformer/best/`, or manually download the release ZIP, verify its checksum and extract it under `models/phase3_transformer/released/` so that `phase3-bert-mini/model/` is inside that folder. Select **Run All** after those steps. The notebook makes no network requests.
 
 All notebook cells were executed with the existing Phase 3 environment and saved checkpoint. Checks confirmed unchanged data, results, weight files and original training dependencies. This verifies the notebook, not a second training run or fresh dependency installation. See `reports/phase3_notebook_verification.json`. The notebook is a post-release local addition; it is not present in the existing `phase-3` tag until Ahmad chooses how to submit this follow-up. No existing tag was moved and no GitHub action was performed.
 
@@ -152,3 +152,5 @@ An extracted copy loaded offline and reproduced all 207 recorded validation pred
 ### Phase 3 publication verification (9 December 2026)
 
 Ahmad published the [phase-3 release](https://github.com/AhmadZabet/csci637-modern-ai-project/releases/tag/phase-3). The public ZIP download is 41,645,172 bytes and matches the verified package SHA-256; its checksum attachment also matches. The phase-3 tagged README includes the download link. Verification evidence is recorded in `reports/phase3_package_verification.json`. Codex used read-only requests and made only local documentation updates. Existing tags and the released package are preserved. Personal explanation of the newer code and any course-portal submission remain unconfirmed.
+
+The notebook's full-test cell runs the frozen checkpoint on all 100 questions and recalculates 80% accuracy and 0.7551 macro-F1 from its new predictions. All predictions and the confusion matrix match the archived run. It verifies the test fingerprint and order first, uses questions only and performs no training, retuning or report rewriting.
